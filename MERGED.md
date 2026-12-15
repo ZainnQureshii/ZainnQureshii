@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 251** (237 merged on GitHub, 14 landed through the project's internal review).
+**Total: 249** (235 merged on GitHub, 14 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -26,12 +26,15 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (237)
+## Merged on GitHub (235)
 
 | Merged | Pull request | Title |
 |---|---|---|
 | 2026-12-15 | [johnfanv2/LenovoLegionLinux#684](https://github.com/johnfanv2/LenovoLegionLinux/pull/684) | docs: use the driver's platform profile names in the power mode guides |
+| 2026-12-15 | [jcubic/jquery.terminal#1090](https://github.com/jcubic/jquery.terminal/pull/1090) | fix local JavaScript and CSS paths in README installation instructions |
 | 2026-12-15 | [holistics/dbml#1091](https://github.com/holistics/dbml/pull/1091) | docs: parseDbmlProject throws CompilerDiagnostics, not CompilerError |
+| 2026-12-15 | [google/sentencepiece#1407](https://github.com/google/sentencepiece/pull/1407) | python: Use the Japanese model in offset mapping examples |
+| 2026-12-15 | [catchorg/Catch2#3253](https://github.com/catchorg/Catch2/pull/3253) | Keep a parent project's USE_FOLDERS setting |
 | 2026-12-15 | [aunetx/blur-my-shell#1347](https://github.com/aunetx/blur-my-shell/pull/1347) | Point GNOME 42 and 3.36/3.38 to the right releases in the README |
 | 2026-12-14 | [skylot/jadx#3111](https://github.com/skylot/jadx/pull/3111) | fix(kotlin-metadata): skip getter rename when the name is already taken |
 | 2026-12-14 | [immichFrame/ImmichFrame#758](https://github.com/immichFrame/ImmichFrame/pull/758) | Fix: Use HTTP for the SPA proxy URL to the Vite dev server |
@@ -260,10 +263,5 @@ below links to the commit that landed.
 | 2026-09-24 | [ankitects/anki#5678](https://github.com/ankitects/anki/pull/5678) | docs: minimum Python for the pylib/aqt packages is 3.10 |
 | 2026-09-24 | [angular/angular-cli#34161](https://github.com/angular/angular-cli/pull/34161) | docs: fix stale Bazel test targets and toolchain versions |
 | 2022-09-02 | [hassanasad/ngx-signature-pad#7](https://github.com/hassanasad/ngx-signature-pad/pull/7) | Add Demo Project |
-| 2022-08-17 | [Flexnet-Dev/sage_theme#5](https://github.com/Flexnet-Dev/sage_theme/pull/5) | Fix Support Page on 1280x700 resolution |
-| 2022-08-17 | [Flexnet-Dev/sage_theme#4](https://github.com/Flexnet-Dev/sage_theme/pull/4) | Fix Blog list page Page on 1280x700 resolution |
-| 2022-08-10 | [Flexnet-Dev/sage_theme#3](https://github.com/Flexnet-Dev/sage_theme/pull/3) | Fix Dealer Page on 1280x700 resolution |
-| 2022-08-01 | [Flexnet-Dev/sage_theme#2](https://github.com/Flexnet-Dev/sage_theme/pull/2) | Fix home page on 1280x700 resolution |
-| 2022-06-24 | [Flexnet-Dev/sage_theme#1](https://github.com/Flexnet-Dev/sage_theme/pull/1) | Fix CSS Errors, Add Prettier and Format style.css |
 | 2021-03-28 | [falsy/clean-architecture-for-frontend#71](https://github.com/falsy/clean-architecture-for-frontend/pull/71) | fixed spelling |
 | 2020-06-19 | [firstcontributions/first-contributions#28081](https://github.com/firstcontributions/first-contributions/pull/28081) | Add Zain Qureshi |
