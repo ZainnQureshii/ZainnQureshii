@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 249** (235 merged on GitHub, 14 landed through the project's internal review).
+**Total: 251** (237 merged on GitHub, 14 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -26,10 +26,12 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (235)
+## Merged on GitHub (237)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-15 | [microsoft/WSL#42528](https://github.com/microsoft/WSL/pull/42528) | docs: fix stale source paths in the technical docs |
+| 2026-12-15 | [microsoft/playwright-mcp#1906](https://github.com/microsoft/playwright-mcp/pull/1906) | docs: fix persistent profile paths in README |
 | 2026-12-15 | [johnfanv2/LenovoLegionLinux#684](https://github.com/johnfanv2/LenovoLegionLinux/pull/684) | docs: use the driver's platform profile names in the power mode guides |
 | 2026-12-15 | [jcubic/jquery.terminal#1090](https://github.com/jcubic/jquery.terminal/pull/1090) | fix local JavaScript and CSS paths in README installation instructions |
 | 2026-12-15 | [holistics/dbml#1091](https://github.com/holistics/dbml/pull/1091) | docs: parseDbmlProject throws CompilerDiagnostics, not CompilerError |
