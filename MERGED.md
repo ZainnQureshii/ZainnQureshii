@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 245** (231 merged on GitHub, 14 landed through the project's internal review).
+**Total: 251** (237 merged on GitHub, 14 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -26,11 +26,17 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (231)
+## Merged on GitHub (237)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-15 | [johnfanv2/LenovoLegionLinux#684](https://github.com/johnfanv2/LenovoLegionLinux/pull/684) | docs: use the driver's platform profile names in the power mode guides |
+| 2026-12-15 | [holistics/dbml#1091](https://github.com/holistics/dbml/pull/1091) | docs: parseDbmlProject throws CompilerDiagnostics, not CompilerError |
+| 2026-12-15 | [aunetx/blur-my-shell#1347](https://github.com/aunetx/blur-my-shell/pull/1347) | Point GNOME 42 and 3.36/3.38 to the right releases in the README |
+| 2026-12-14 | [skylot/jadx#3111](https://github.com/skylot/jadx/pull/3111) | fix(kotlin-metadata): skip getter rename when the name is already taken |
 | 2026-12-14 | [immichFrame/ImmichFrame#758](https://github.com/immichFrame/ImmichFrame/pull/758) | Fix: Use HTTP for the SPA proxy URL to the Vite dev server |
+| 2026-12-14 | [github/spec-kit#5847](https://github.com/github/spec-kit/pull/5847) | fix(extensions): link the git extension README by URL in the github extension README |
+| 2026-12-14 | [github/awesome-copilot#7171](https://github.com/github/awesome-copilot/pull/7171) | Treat standalone Python scripts as entry points in docs-sync-audit 🤖🤖🤖 |
 | 2026-12-14 | [NeogitOrg/neogit#2046](https://github.com/NeogitOrg/neogit/pull/2046) | fix(status): align filenames after Unicode mode labels |
 | 2026-12-14 | [IronLanguages/ironpython3#2236](https://github.com/IronLanguages/ironpython3/pull/2236) | Fix README shortcut to the Installation section |
 | 2026-12-13 | [zeromicro/go-zero#5917](https://github.com/zeromicro/go-zero/pull/5917) | fix(goctl): allow multiple hyphens in API prefixes |
