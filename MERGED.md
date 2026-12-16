@@ -1,16 +1,17 @@
 # Merged open source pull requests
 
-**Total: 251** (237 merged on GitHub, 14 landed through the project's internal review).
+**Total: 257** (242 merged on GitHub, 15 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
 GitHub Docs team landed one fix in its own pull request with me as co-author. Each internal landing
 below links to the commit that landed.
 
-## Landed through internal review (14)
+## Landed through internal review (15)
 
 | Landed | Organization | Pull request | Title | Landed commit |
 |---|---|---|---|---|
+| 2026-12-16 | Meta | [meta-pytorch/torchrec#5250](https://github.com/meta-pytorch/torchrec/pull/5250) | Honor dtype for MLP's swish_layernorm activation | [e515d68](https://github.com/meta-pytorch/torchrec/commit/e515d68f2fbdac518775aa6aa14197da819e0bf6) |
 | 2026-12-10 | Meta | [meta/time#614](https://github.com/meta/time/pull/614) | ntpcheck: fail when signfile cannot read the input | [b8ef719](https://github.com/meta/time/commit/b8ef719a4987a1319247eaaf8bfe859f386b2c4b) |
 | 2026-12-09 | Meta | [meta/igl#461](https://github.com/meta/igl/pull/461) | igl \| vulkan \| Fix maximum mip levels for 3D textures in Texture::create() | [2c283b3](https://github.com/meta/igl/commit/2c283b3c2dd6b92f2438132535e23627606a189e) |
 | 2026-12-09 | Meta | [facebookincubator/scrut#87](https://github.com/facebookincubator/scrut/pull/87) | Preserve testcase configuration when updating Markdown | [1475174](https://github.com/facebookincubator/scrut/commit/14751749ab37e84fc726087669b40a9bea9ab728) |
@@ -26,10 +27,15 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (237)
+## Merged on GitHub (242)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-16 | [microsoft/vcpkg#55766](https://github.com/microsoft/vcpkg/pull/55766) | [rapidhash] Fix license |
+| 2026-12-16 | [ianstormtaylor/slate#6407](https://github.com/ianstormtaylor/slate/pull/6407) | Keep custom properties in Range.transform and Point.transform |
+| 2026-12-16 | [google/wireit#1579](https://github.com/google/wireit/pull/1579) | Update npm watch commands in the docs |
+| 2026-12-16 | [google/wireit#1578](https://github.com/google/wireit/pull/1578) | Fix the documented service type and two schema help links |
+| 2026-12-16 | [Canner/WrenAI#2937](https://github.com/Canner/WrenAI/pull/2937) | docs(sdk): list the OpenAI package for the LangChain examples |
 | 2026-12-15 | [microsoft/WSL#42528](https://github.com/microsoft/WSL/pull/42528) | docs: fix stale source paths in the technical docs |
 | 2026-12-15 | [microsoft/playwright-mcp#1906](https://github.com/microsoft/playwright-mcp/pull/1906) | docs: fix persistent profile paths in README |
 | 2026-12-15 | [johnfanv2/LenovoLegionLinux#684](https://github.com/johnfanv2/LenovoLegionLinux/pull/684) | docs: use the driver's platform profile names in the power mode guides |
