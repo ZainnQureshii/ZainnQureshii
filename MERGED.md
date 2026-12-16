@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 257** (242 merged on GitHub, 15 landed through the project's internal review).
+**Total: 265** (250 merged on GitHub, 15 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -27,14 +27,22 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (242)
+## Merged on GitHub (250)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-16 | [truffleruby/truffleruby#4659](https://github.com/truffleruby/truffleruby/pull/4659) | Fix the latest dev build download in the CI testing guide |
 | 2026-12-16 | [microsoft/vcpkg#55766](https://github.com/microsoft/vcpkg/pull/55766) | [rapidhash] Fix license |
+| 2026-12-16 | [microsoft/garnet#2504](https://github.com/microsoft/garnet/pull/2504) | [Docs] Fix file paths and type names in the developer configuration guide |
+| 2026-12-16 | [microsoft/garnet#2502](https://github.com/microsoft/garnet/pull/2502) | [Docs] Fix the checkout paths on the Onboarding page |
 | 2026-12-16 | [ianstormtaylor/slate#6407](https://github.com/ianstormtaylor/slate/pull/6407) | Keep custom properties in Range.transform and Point.transform |
 | 2026-12-16 | [google/wireit#1579](https://github.com/google/wireit/pull/1579) | Update npm watch commands in the docs |
 | 2026-12-16 | [google/wireit#1578](https://github.com/google/wireit/pull/1578) | Fix the documented service type and two schema help links |
+| 2026-12-16 | [google/fonts#11726](https://github.com/google/fonts/pull/11726) | catalog/designers: fix Saber Rastikerdar avatar and ParaType bio links |
+| 2026-12-16 | [firebase/functions-samples#1385](https://github.com/firebase/functions-samples/pull/1385) | docs: fix contributor guide and license links in READMEs |
+| 2026-12-16 | [dotnet/yarp#3094](https://github.com/dotnet/yarp/pull/3094) | Fix dead link and outdated proxy API names in sample READMEs |
+| 2026-12-16 | [airbnb/lottie-ios#2718](https://github.com/airbnb/lottie-ios/pull/2718) | Fix code samples in value provider and Interpolatable docs |
+| 2026-12-16 | [airbnb/lottie-ios#2717](https://github.com/airbnb/lottie-ios/pull/2717) | Correct default values and error behavior in DotLottieFile loader docs |
 | 2026-12-16 | [Canner/WrenAI#2937](https://github.com/Canner/WrenAI/pull/2937) | docs(sdk): list the OpenAI package for the LangChain examples |
 | 2026-12-15 | [microsoft/WSL#42528](https://github.com/microsoft/WSL/pull/42528) | docs: fix stale source paths in the technical docs |
 | 2026-12-15 | [microsoft/playwright-mcp#1906](https://github.com/microsoft/playwright-mcp/pull/1906) | docs: fix persistent profile paths in README |
