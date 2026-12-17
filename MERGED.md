@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 265** (250 merged on GitHub, 15 landed through the project's internal review).
+**Total: 266** (251 merged on GitHub, 15 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -27,7 +27,7 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (250)
+## Merged on GitHub (251)
 
 | Merged | Pull request | Title |
 |---|---|---|
@@ -43,6 +43,7 @@ below links to the commit that landed.
 | 2026-12-16 | [dotnet/yarp#3094](https://github.com/dotnet/yarp/pull/3094) | Fix dead link and outdated proxy API names in sample READMEs |
 | 2026-12-16 | [airbnb/lottie-ios#2718](https://github.com/airbnb/lottie-ios/pull/2718) | Fix code samples in value provider and Interpolatable docs |
 | 2026-12-16 | [airbnb/lottie-ios#2717](https://github.com/airbnb/lottie-ios/pull/2717) | Correct default values and error behavior in DotLottieFile loader docs |
+| 2026-12-16 | [SFTtech/openage#1843](https://github.com/SFTtech/openage/pull/1843) | convert: propagate parallel media export errors |
 | 2026-12-16 | [Canner/WrenAI#2937](https://github.com/Canner/WrenAI/pull/2937) | docs(sdk): list the OpenAI package for the LangChain examples |
 | 2026-12-15 | [microsoft/WSL#42528](https://github.com/microsoft/WSL/pull/42528) | docs: fix stale source paths in the technical docs |
 | 2026-12-15 | [microsoft/playwright-mcp#1906](https://github.com/microsoft/playwright-mcp/pull/1906) | docs: fix persistent profile paths in README |
