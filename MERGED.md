@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 277** (262 merged on GitHub, 15 landed through the project's internal review).
+**Total: 282** (267 merged on GitHub, 15 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -27,10 +27,15 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (262)
+## Merged on GitHub (267)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-19 | [microsoft/TypeChat#574](https://github.com/microsoft/TypeChat/pull/574) | docs(python): fix the install and run commands for the examples |
+| 2026-12-18 | [apple/containerization#1066](https://github.com/apple/containerization/pull/1066) | Correct the SwiftPM minor-version requirement in the README |
+| 2026-12-18 | [dotnet/orleans#11769](https://github.com/dotnet/orleans/pull/11769) | docs(durable-jobs): repair links after package consolidation |
+| 2026-12-18 | [microsoft/ML-For-Beginners#1125](https://github.com/microsoft/ML-For-Beginners/pull/1125) | [NLP] Fix the data path in the first Hotel Reviews example |
+| 2026-12-18 | [labstack/echo#3181](https://github.com/labstack/echo/pull/3181) | docs(middleware): correct CORS AllowMethods and AllowHeaders defaults |
 | 2026-12-18 | [microsoft/generative-ai-for-beginners#1553](https://github.com/microsoft/generative-ai-for-beginners/pull/1553) | Add the missing Jupyter install step to the local setup guides |
 | 2026-12-18 | [microsoft/ai-agents-for-beginners#820](https://github.com/microsoft/ai-agents-for-beginners/pull/820) | [Lesson-08] Fix the Python workflow examples for Agent Framework 1.26 |
 | 2026-12-18 | [microsoft/vscode#337820](https://github.com/microsoft/vscode/pull/337820) | Fix setting names in the npm extension README |
