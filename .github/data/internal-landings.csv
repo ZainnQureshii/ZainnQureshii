@@ -1,0 +1,16 @@
+date,organization,repo,number,title,commit
+2026-12-16,Meta,meta-pytorch/torchrec,5250,Honor dtype for MLP's swish_layernorm activation,e515d68f2fbdac518775aa6aa14197da819e0bf6
+2026-12-10,Meta,meta/time,614,ntpcheck: fail when signfile cannot read the input,b8ef719a4987a1319247eaaf8bfe859f386b2c4b
+2026-12-09,Meta,meta/igl,461,igl | vulkan | Fix maximum mip levels for 3D textures in Texture::create(),2c283b3c2dd6b92f2438132535e23627606a189e
+2026-12-09,Meta,facebookincubator/scrut,87,Preserve testcase configuration when updating Markdown,14751749ab37e84fc726087669b40a9bea9ab728
+2026-12-08,Meta,meta-pytorch/torchft,412,Clamp retry backoff sleep to the timeout deadline,e959164a40e4ef128446895088666aeed54ef9cb
+2026-12-08,Meta,meta-pytorch/botorch,3590,Fix dead Ax and paper links in docs and MOBO tutorials,4e860b7adf9ec60a4a996b6c045c60b5379872f1
+2026-12-02,Meta,meta/memlab,184,fix(core): honor snapshot inputs in find-leaks,1d31027535593da161382247af435e6175c7ac0e
+2026-12-01,Meta,facebookresearch/pytorch3d,2069,"Keep dtype when indexing Translate, Scale and Rotate",69d6a5804ff978799a29bfa37a8bdcf27daaff85
+2026-11-30,Meta,meta/openzl,1275,Terminate the last SDDL statement at end of file,c01b72013ab528b0088d55ca0bab84f917c7af4b
+2026-11-30,Meta,meta-pytorch/monarch,5428,Fix broken guide links in Monarch documentation,2350a511840c917e7ece8a24bbea6ea8ad5b67cd
+2026-11-24,Meta,meta/watchman,1371,Await the log queue in pywatchman_aio pop_log,6d92cfdca7fe1c3efe510d616b121340fe35b94c
+2026-11-19,Meta,meta/folly,2742,Handle signed overflow in checked_div and checked_mod,e7490bbdf297d3a85161106a59df9fe8811e8eec
+2026-11-16,Meta,meta/memlab,177,fix(e2e): fall back to the built-in synthesizers when plugin discovery finds none,a9891dd21fde59ea8cca90ab1b1d71bf09bc363a
+2026-11-12,Meta,facebookresearch/faiss,5882,Fix pack_bitstrings with NumPy bit widths,65a4e3880ece1494c9d79e06f886c89810a1f85a
+2026-11-10,GitHub,github/docs,46876,Fix variable examples in reusable content docs,e38b7f35ef5ae31db6d918a44083c75745b03a88

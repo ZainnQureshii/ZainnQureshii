@@ -1,0 +1,242 @@
+name: Update merged PR count
+
+'on':
+  push:
+    branches: [main]
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+    inputs:
+      allow_lower:
+        description: Write the new count also if it is lower than the badge
+        type: boolean
+        default: false
+
+concurrency:
+  group: update-merged
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+
+      - name: Rebuild the tables and the badge
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ALLOW_LOWER: ${{ github.event_name == 'workflow_dispatch' && inputs.allow_lower }}
+        run: |
+          python3 - <<'PY'
+          import csv
+          import json
+          import os
+          import re
+          import subprocess
+          import time
+          from datetime import datetime, timedelta, timezone
+          from pathlib import Path
+
+          AUTHOR = "ZainnQureshii"
+          QUERY = f"is:pr is:closed is:public author:{AUTHOR} -org:portalio"
+          PAGE_SIZE = 100
+          SEARCH_CAP = 1000
+          STAMP = "%Y-%m-%dT%H:%M:%SZ"
+          REPO = r"[\w.-]+/[\w.-]+"
+          PR_URL = re.compile(rf"https://github\.com/({REPO})/pull/([1-9][0-9]*)")
+          BADGE = r'(/badge/merged%20PRs-)([0-9]+)(-[^\n]*?\balt=")([0-9]+)( merged PRs")'
+          CSV_FIELDS = ["date", "organization", "repo", "number", "title", "commit"]
+          INTERNAL_HEAD = (
+              "| Landed | Organization | Pull request | Title | Landed commit |\n"
+              "|---|---|---|---|---|\n"
+          )
+          GITHUB_HEAD = "| Merged | Pull request | Title |\n|---|---|---|\n"
+
+
+          def search_page(query, page):
+              time.sleep(3)
+              result = subprocess.check_output(
+                  ["gh", "api", "--method", "GET", "search/issues",
+                   "-f", f"q={query}", "-f", "sort=created", "-f", "order=asc",
+                   "-F", f"per_page={PAGE_SIZE}", "-F", f"page={page}"],
+                  timeout=60,
+              )
+              data = json.loads(result)
+              if data["incomplete_results"] is not False:
+                  raise SystemExit("GitHub returned an incomplete search result")
+              return data["total_count"], data["items"]
+
+
+          def search_all(start, end, query=QUERY):
+              total, items = search_page(query, 1)
+              if total > SEARCH_CAP:
+                  if start >= end:
+                      raise SystemExit("GitHub search cap exceeded in one second")
+                  middle = start + timedelta(seconds=int((end - start).total_seconds()) // 2)
+                  items = []
+                  for first, last in ((start, middle), (middle + timedelta(seconds=1), end)):
+                      dates = f"created:{first.strftime(STAMP)}..{last.strftime(STAMP)}"
+                      items.extend(search_all(first, last, f"{QUERY} {dates}"))
+              else:
+                  for page in range(2, (total + PAGE_SIZE - 1) // PAGE_SIZE + 1):
+                      page_total, more = search_page(query, page)
+                      if page_total != total:
+                          raise SystemExit("GitHub search total changed during pagination")
+                      items.extend(more)
+              if len(items) != total:
+                  raise SystemExit(f"GitHub returned {len(items)} of {total} pull requests")
+              return items
+
+
+          def pr_key(repo, number):
+              return repo.lower(), number
+
+
+          def read_internal():
+              with Path(".github/data/internal-landings.csv").open(encoding="utf-8", newline="") as file:
+                  reader = csv.DictReader(file, strict=True)
+                  if reader.fieldnames != CSV_FIELDS:
+                      raise SystemExit("Invalid internal-landings.csv header")
+                  landings = {}
+                  for line, row in enumerate(reader, 2):
+                      if None in row or not all(row.values()) or not (
+                          re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", row["date"])
+                          and row["organization"].strip()
+                          and re.fullmatch(REPO, row["repo"])
+                          and re.fullmatch(r"[1-9][0-9]*", row["number"])
+                          and row["title"].strip()
+                          and re.fullmatch(r"[0-9a-f]{40}", row["commit"])
+                      ):
+                          raise SystemExit(f"Invalid internal-landings.csv row {line}")
+                      key = pr_key(row["repo"], row["number"])
+                      if key in landings:
+                          raise SystemExit(f"Duplicate internal-landings.csv row {line}")
+                      landings[key] = row
+              return landings
+
+
+          def split_pulls(items, landings):
+              public = {}
+              for item in items:
+                  repo, number = PR_URL.fullmatch(item["html_url"]).groups()
+                  key = pr_key(repo, number)
+                  if (key in public or item["user"]["login"].lower() != AUTHOR.lower()
+                          or item["state"] != "closed" or key[0].startswith("portalio/")):
+                      raise SystemExit("GitHub returned a duplicate or out-of-scope pull request")
+                  public[key] = item
+
+              missing = landings.keys() - public.keys()
+              if missing:
+                  raise SystemExit(
+                      f"{len(missing)} internal-landings.csv rows are missing from the public closed-PR search. "
+                      "Check the PR, author, state and repository visibility."
+                  )
+              merged = {key: item for key, item in public.items() if item["pull_request"]["merged_at"]}
+              internal = [row for key, row in landings.items() if key not in merged]
+              for key in public.keys() - merged.keys() - landings.keys():
+                  if any(label["name"] == "Merged" for label in public[key]["labels"]):
+                      print(f"::warning::{key[0]}#{key[1]} has the Merged label. Verify the landing before adding it.")
+              return (
+                  sorted(merged.values(), key=lambda item: item["pull_request"]["merged_at"], reverse=True),
+                  sorted(internal, key=lambda row: row["date"], reverse=True),
+              )
+
+
+          def cell(text):
+              parts = re.split(r"(`[^`]*`)", " ".join(text.split()))
+              parts[::2] = [part.replace("<", "&lt;") for part in parts[::2]]
+              return "".join(parts).replace("|", "\\|")
+
+
+          def pr_link(url):
+              repo, number = PR_URL.fullmatch(url).groups()
+              return f"[{repo}#{number}]({url})"
+
+
+          def github_row(item):
+              date = item["pull_request"]["merged_at"][:10]
+              return f"| {date} | {pr_link(item['html_url'])} | {cell(item['title'])} |\n"
+
+
+          def internal_row(row):
+              repo, number, commit = row["repo"], row["number"], row["commit"]
+              link = pr_link(f"https://github.com/{repo}/pull/{number}")
+              proof = f"[{commit[:7]}](https://github.com/{repo}/commit/{commit})"
+              return f"| {row['date']} | {cell(row['organization'])} | {link} | {cell(row['title'])} | {proof} |\n"
+
+
+          def replace_once(text, pattern, replacement, name):
+              result, count = re.subn(pattern, replacement, text)
+              if count != 1:
+                  raise SystemExit(f"Expected one {name}, found {count}")
+              return result
+
+
+          def replace_table(text, heading, header, rows):
+              pattern = rf"(?m)^(## {heading} \()[0-9]+(\)\n\n{re.escape(header)})(?:\|.*\n)*(?=\n|\Z)"
+              return replace_once(text, pattern, lambda m: f"{m[1]}{len(rows)}{m[2]}{''.join(rows)}", heading)
+
+
+          def main():
+              landings = read_internal()
+              start = datetime(2008, 1, 1, tzinfo=timezone.utc)
+              end = datetime.now(timezone.utc).replace(microsecond=0)
+              merged, internal = split_pulls(search_all(start, end), landings)
+              total = len(merged) + len(internal)
+
+              readme_path, merged_path = Path("README.md"), Path("MERGED.md")
+              readme = readme_path.read_text(encoding="utf-8")
+              merged_text = merged_path.read_text(encoding="utf-8")
+              badge = re.search(BADGE, readme)
+              if badge is None:
+                  raise SystemExit("Merged PR badge missing from README.md")
+              if total < int(badge[2]) and os.environ.get("ALLOW_LOWER") != "true":
+                  raise SystemExit(f"Count dropped from {badge[2]} to {total}. Check the total, then use allow_lower.")
+
+              new_readme = replace_once(
+                  readme, BADGE, lambda m: f"{m[1]}{total}{m[3]}{total}{m[5]}", "README badge"
+              )
+              new_merged = replace_once(
+                  merged_text, r"(?m)^\*\*Total: [0-9]+\*\* \([0-9]+ merged on GitHub, [0-9]+ landed through ",
+                  f"**Total: {total}** ({len(merged)} merged on GitHub, {len(internal)} landed through ",
+                  "MERGED.md total",
+              )
+              new_merged = replace_table(new_merged, "Landed through internal review", INTERNAL_HEAD,
+                                         [internal_row(row) for row in internal])
+              new_merged = replace_table(new_merged, "Merged on GitHub", GITHUB_HEAD,
+                                         [github_row(item) for item in merged])
+
+              if new_readme != readme:
+                  readme_path.write_text(new_readme, encoding="utf-8")
+              if new_merged != merged_text:
+                  merged_path.write_text(new_merged, encoding="utf-8")
+              print(f"Total {total}: {len(merged)} merged on GitHub, {len(internal)} landed through internal review")
+
+
+          main()
+          PY
+
+      - name: Commit and push the update
+        shell: bash
+        run: |
+          if git diff --quiet -- README.md MERGED.md; then
+            age=$(( ($(date +%s) - $(git log -1 --format=%ct)) / 86400 ))
+            if [ "$age" -lt 45 ]; then
+              echo "No change."
+              exit 0
+            fi
+            message="Keep the merged PR count schedule active"
+            options=(--allow-empty)
+          else
+            message="Update merged PR count"
+            options=()
+          fi
+          git -c user.name="github-actions[bot]" \
+            -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit "${options[@]}" -m "$message" -- README.md MERGED.md
+          git push origin HEAD:refs/heads/main
