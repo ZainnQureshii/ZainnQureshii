@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 287** (272 merged on GitHub, 15 landed through the project's internal review).
+**Total: 289** (274 merged on GitHub, 15 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -27,10 +27,12 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (272)
+## Merged on GitHub (274)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-20 | [awslabs/llrt#2024](https://github.com/awslabs/llrt/pull/2024) | docs: fix the local SAM container example URL |
+| 2026-12-20 | [google/go-github#4813](https://github.com/google/go-github/pull/4813) | docs: Use the built-in organization iterator |
 | 2026-12-20 | [meta/opaque-ke#443](https://github.com/meta/opaque-ke/pull/443) | Document Rand's sys_rng feature for API examples |
 | 2026-12-20 | [premake/premake-core#2838](https://github.com/premake/premake-core/pull/2838) | Use IncludePath for external include dirs with MSVC toolsets before v142 |
 | 2026-12-19 | [istio/istio#63202](https://github.com/istio/istio/pull/63202) | dns: answer search-suffixed wildcard lookups with addresses |
