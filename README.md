@@ -16,7 +16,7 @@ I work with coding agents as a team rather than one at a time. A single agent tr
 
 <p align="center">
   <a href="https://github.com/ZainnQureshii/ZainnQureshii/blob/main/MERGED.md"><img src="https://img.shields.io/badge/Open%20Source%20Contributor-30363D?style=for-the-badge&amp;logo=opensourceinitiative&amp;logoColor=white" height="28" alt="Open Source Contributor"></a>
-  <a href="https://github.com/ZainnQureshii/ZainnQureshii/blob/main/MERGED.md"><img src="https://img.shields.io/badge/merged%20PRs-289-38CABB?style=for-the-badge&amp;logo=git&amp;logoColor=white" height="28" alt="289 merged PRs"></a>
+  <a href="https://github.com/ZainnQureshii/ZainnQureshii/blob/main/MERGED.md"><img src="https://img.shields.io/badge/merged%20PRs-290-38CABB?style=for-the-badge&amp;logo=git&amp;logoColor=white" height="28" alt="290 merged PRs"></a>
 </p>
 
 <br>
