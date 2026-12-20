@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 283** (268 merged on GitHub, 15 landed through the project's internal review).
+**Total: 285** (270 merged on GitHub, 15 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -27,10 +27,12 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (268)
+## Merged on GitHub (270)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-19 | [istio/istio#63202](https://github.com/istio/istio/pull/63202) | dns: answer search-suffixed wildcard lookups with addresses |
+| 2026-12-19 | [github/markup#2131](https://github.com/github/markup/pull/2131) | Fix the broken Primer link in the contributing guide |
 | 2026-12-19 | [PointCloudLibrary/pcl#6538](https://github.com/PointCloudLibrary/pcl/pull/6538) | [io] Preserve sensor pose precision in PCD and PLY writers |
 | 2026-12-19 | [microsoft/TypeChat#574](https://github.com/microsoft/TypeChat/pull/574) | docs(python): fix the install and run commands for the examples |
 | 2026-12-18 | [apple/containerization#1066](https://github.com/apple/containerization/pull/1066) | Correct the SwiftPM minor-version requirement in the README |
