@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 302** (287 merged on GitHub, 15 landed through the project's internal review).
+**Total: 303** (288 merged on GitHub, 15 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -27,10 +27,11 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (287)
+## Merged on GitHub (288)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-21 | [Azure/azure-cli#34604](https://github.com/Azure/azure-cli/pull/34604) | {Docs} Fix #14655: Correct the Python requirement for contributor setup |
 | 2026-12-21 | [microsoft/inshellisense#529](https://github.com/microsoft/inshellisense/pull/529) | docs: add the zsh plugin path for users who set ZDOTDIR |
 | 2026-12-21 | [Azure/bicep#20756](https://github.com/Azure/bicep/pull/20756) | Fix the icon directory links in the README License section |
 | 2026-12-21 | [google/comprehensive-rust#3320](https://github.com/google/comprehensive-rust/pull/3320) | Use `cargo xtask` commands in the unsafe deep dive setup page |
