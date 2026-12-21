@@ -1,0 +1,936 @@
+{
+ "about": "Companies for the Open source list in README.md. The job ranks them by value_usd_b (market value in billions of USD; latest valuation for a private company), an entry with placed_after goes right after that company, and it shows the first `limit` that have a merged PR. owners: GitHub accounts of the company, lower case. projects: repo -> name shown, in the order shown; a merged repo not listed is left out, and a company with none listed shows its repo names. checked: merged GitHub accounts judged not to belong on the list, with the reason. Ranked by Zain on 21 Dec 2026 from values of 18 Dec 2026.",
+ "limit": 20,
+ "intro": "**Open source.** I also contribute to the open source projects the industry builds on. These companies have merged my work:",
+ "companies": [
+  {
+   "name": "Apple",
+   "value_usd_b": 4910,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "apple",
+    "swiftlang"
+   ],
+   "projects": {
+    "apple/swift-nio": "SwiftNIO",
+    "apple/foundationdb": "FoundationDB",
+    "apple/containerization": "Containerization",
+    "apple/swift-protobuf": "Swift Protobuf"
+   }
+  },
+  {
+   "name": "Google",
+   "value_usd_b": 3430,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "google",
+    "angular",
+    "firebase",
+    "googlechrome",
+    "puppeteer",
+    "googleapis",
+    "googlecloudplatform",
+    "flutter",
+    "golang",
+    "tensorflow",
+    "android",
+    "google-deepmind"
+   ],
+   "projects": {
+    "angular/angular": "Angular",
+    "angular/angular-cli": "Angular",
+    "angular/components": "Angular",
+    "google/closure-compiler": "Closure Compiler",
+    "firebase/flutterfire": "Firebase",
+    "firebase/functions-samples": "Firebase",
+    "google/or-tools": "OR-Tools"
+   }
+  },
+  {
+   "name": "NVIDIA",
+   "value_usd_b": 3390,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "nvidia",
+    "nvlabs"
+   ],
+   "projects": {
+    "nvidia/warp": "Warp",
+    "nvidia/skillspector": "SkillSpector"
+   }
+  },
+  {
+   "name": "Microsoft",
+   "value_usd_b": 3360,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "microsoft",
+    "dotnet",
+    "azure",
+    "azure-samples",
+    "microsoftdocs",
+    "powershell",
+    "officedev",
+    "microsoftedge",
+    "babylonjs"
+   ],
+   "projects": {
+    "microsoft/vscode": "VS Code",
+    "dotnet/runtime": "the .NET runtime",
+    "microsoft/playwright": "Playwright",
+    "microsoft/wsl": "WSL"
+   }
+  },
+  {
+   "name": "Amazon",
+   "value_usd_b": 2860,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "aws",
+    "awslabs",
+    "aws-samples",
+    "amzn",
+    "aws-amplify",
+    "aws-powertools"
+   ],
+   "projects": {
+    "aws/aws-cdk": "AWS CDK",
+    "aws-samples/aws-cdk-examples": "AWS CDK",
+    "awslabs/llrt": "LLRT"
+   }
+  },
+  {
+   "name": "Anthropic",
+   "value_usd_b": 2073,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "anthropics"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Broadcom",
+   "value_usd_b": 1871,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "broadcom",
+    "vmware",
+    "vmware-tanzu"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Meta",
+   "value_usd_b": 1820,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "meta",
+    "facebook",
+    "facebookresearch",
+    "facebookincubator",
+    "facebookexperimental",
+    "meta-pytorch",
+    "react",
+    "reactjs"
+   ],
+   "projects": {
+    "react/react-native": "React Native",
+    "meta/zstd": "zstd",
+    "meta/folly": "folly",
+    "facebookresearch/faiss": "Faiss",
+    "facebookresearch/pytorch3d": "PyTorch3D"
+   },
+   "note": "some landed through Meta's internal review"
+  },
+  {
+   "name": "GitHub",
+   "value_usd_b": null,
+   "as_of": null,
+   "owners": [
+    "github"
+   ],
+   "projects": {
+    "github/spec-kit": "Spec Kit",
+    "github/awesome-copilot": "Awesome Copilot",
+    "github/docs": "GitHub Docs"
+   },
+   "placed_after": "Meta",
+   "why": "Owned by Microsoft, so no market value of its own; Zain kept its own bullet, placed by how well known it is (21 Dec 2026)"
+  },
+  {
+   "name": "Tesla",
+   "value_usd_b": 1555,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "teslamotors"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "OpenAI",
+   "value_usd_b": 1254,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "openai"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Samsung",
+   "value_usd_b": 906,
+   "as_of": "21 Dec 2026",
+   "owners": [
+    "samsung"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "AMD",
+   "value_usd_b": 841,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "amd",
+    "rocm"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Cisco",
+   "value_usd_b": 516,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "cisco",
+    "cisco-open"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Palantir",
+   "value_usd_b": 471,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "palantir"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Tencent",
+   "value_usd_b": 404,
+   "as_of": "21 Dec 2026",
+   "owners": [
+    "tencent"
+   ],
+   "projects": {
+    "tencent/puerts": "PuerTS"
+   }
+  },
+  {
+   "name": "ByteDance",
+   "value_usd_b": 400,
+   "as_of": "12 Nov 2026",
+   "owners": [
+    "bytedance",
+    "cloudwego"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Oracle",
+   "value_usd_b": 376,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "oracle",
+    "graalvm",
+    "oracle-samples"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Intel",
+   "value_usd_b": 312,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "intel",
+    "openvinotoolkit"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "IBM",
+   "value_usd_b": 261,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "ibm",
+    "docling-project"
+   ],
+   "projects": {
+    "docling-project/docling": "Docling"
+   }
+  },
+  {
+   "name": "Netflix",
+   "value_usd_b": 253,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "netflix"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Databricks",
+   "value_usd_b": 234,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "databricks"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "SAP",
+   "value_usd_b": 233,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "sap",
+    "sap-samples"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Shopify",
+   "value_usd_b": 213,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "shopify"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Alibaba",
+   "value_usd_b": 208,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "alibaba",
+    "qwenlm"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Stripe",
+   "value_usd_b": 206,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "stripe"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Qualcomm",
+   "value_usd_b": 181,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "qualcomm",
+    "quic"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Huawei",
+   "value_usd_b": 128,
+   "as_of": "Aug 2025",
+   "owners": [
+    "huawei",
+    "huaweicloud"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Salesforce",
+   "value_usd_b": 125.5,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "salesforce",
+    "forcedotcom"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Spotify",
+   "value_usd_b": 123.1,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "spotify"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Uber",
+   "value_usd_b": 122.2,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "uber",
+    "uber-go"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Cloudflare",
+   "value_usd_b": 121.8,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "cloudflare"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Airbnb",
+   "value_usd_b": 110,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "airbnb"
+   ],
+   "projects": {
+    "airbnb/lottie-ios": "Lottie for iOS"
+   }
+  },
+  {
+   "name": "Snowflake",
+   "value_usd_b": 105,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "snowflakedb",
+    "snowflake-labs"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Adobe",
+   "value_usd_b": 79.8,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "adobe"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Ant Group",
+   "value_usd_b": 78.5,
+   "as_of": "Jul 2023",
+   "owners": [
+    "antgroup",
+    "ant-design"
+   ],
+   "projects": {
+    "ant-design/ant-design": "Ant Design"
+   }
+  },
+  {
+   "name": "Datadog",
+   "value_usd_b": 73.3,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "datadog"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Xiaomi",
+   "value_usd_b": 67.2,
+   "as_of": "21 Dec 2026",
+   "owners": [
+    "xiaomi"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "PayPal",
+   "value_usd_b": 46,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "paypal"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Block",
+   "value_usd_b": 40.2,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "square",
+    "block"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Atlassian",
+   "value_usd_b": 32.2,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "atlassian",
+    "atlassian-labs"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Twilio",
+   "value_usd_b": 26.1,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "twilio"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "ClickHouse",
+   "value_usd_b": 25,
+   "as_of": "14 Dec 2026",
+   "owners": [
+    "clickhouse"
+   ],
+   "projects": {
+    "clickhouse/clickhouse": "ClickHouse"
+   }
+  },
+  {
+   "name": "MongoDB",
+   "value_usd_b": 21.8,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "mongodb"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Baidu",
+   "value_usd_b": 21.1,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "baidu",
+    "paddlepaddle"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Hugging Face",
+   "value_usd_b": 12.93,
+   "as_of": "3 Sep 2026",
+   "owners": [
+    "huggingface"
+   ],
+   "projects": {
+    "huggingface/datasets": "Datasets",
+    "huggingface/lerobot": "LeRobot"
+   },
+   "why": "NVIDIA agreed to buy it; the sale is not complete, so it keeps its own bullet"
+  },
+  {
+   "name": "Vercel",
+   "value_usd_b": 10.8,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "vercel"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Pinterest",
+   "value_usd_b": 9.9,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "pinterest"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Grafana Labs",
+   "value_usd_b": 9,
+   "as_of": "25 Feb 2026",
+   "owners": [
+    "grafana"
+   ],
+   "projects": {
+    "grafana/k6": "k6",
+    "grafana/loki": "Loki",
+    "grafana/alloy": "Alloy"
+   }
+  },
+  {
+   "name": "Elastic",
+   "value_usd_b": 8.4,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "elastic"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "JetBrains",
+   "value_usd_b": 8,
+   "as_of": "Jan 2026",
+   "owners": [
+    "jetbrains",
+    "kotlin"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Dropbox",
+   "value_usd_b": 7.6,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "dropbox"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "OutSystems",
+   "value_usd_b": 4.3,
+   "as_of": "Oct 2022",
+   "owners": [
+    "outsystems",
+    "ionic-team"
+   ],
+   "projects": {
+    "ionic-team/ionic-framework": "Ionic Framework"
+   }
+  },
+  {
+   "name": "Lightning AI",
+   "value_usd_b": 2.5,
+   "as_of": "Jan 2026",
+   "owners": [
+    "lightning-ai"
+   ],
+   "projects": {
+    "lightning-ai/pytorch-lightning": "PyTorch Lightning"
+   }
+  },
+  {
+   "name": "Expo",
+   "value_usd_b": null,
+   "as_of": null,
+   "owners": [
+    "expo"
+   ],
+   "projects": {
+    "expo/expo": "Expo"
+   },
+   "placed_after": "Lightning AI",
+   "why": "No stated value; placed below Lightning AI, which has one"
+  },
+  {
+   "name": "Docker",
+   "value_usd_b": 2.1,
+   "as_of": "Mar 2022",
+   "owners": [
+    "docker"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Netlify",
+   "value_usd_b": 2,
+   "as_of": "Nov 2021",
+   "owners": [
+    "netlify",
+    "gatsbyjs"
+   ],
+   "projects": {
+    "gatsbyjs/gatsby": "Gatsby"
+   }
+  },
+  {
+   "name": "Canonical",
+   "value_usd_b": 1.5,
+   "as_of": "Mar 2026",
+   "owners": [
+    "canonical"
+   ],
+   "projects": {}
+  },
+  {
+   "name": "Rapid7",
+   "value_usd_b": 1.39,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "rapid7"
+   ],
+   "projects": {
+    "rapid7/metasploit-framework": "Metasploit"
+   }
+  },
+  {
+   "name": "Aqua Security",
+   "value_usd_b": 1,
+   "as_of": "Jan 2024",
+   "owners": [
+    "aquasecurity"
+   ],
+   "projects": {
+    "aquasecurity/trivy": "Trivy"
+   }
+  },
+  {
+   "name": "Coder",
+   "value_usd_b": 0.38,
+   "as_of": "Apr 2026",
+   "owners": [
+    "coder"
+   ],
+   "projects": {
+    "coder/code-server": "code-server"
+   }
+  },
+  {
+   "name": "GitKraken",
+   "value_usd_b": 0.15,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "gitkraken"
+   ],
+   "projects": {
+    "gitkraken/vscode-gitlens": "GitLens"
+   }
+  },
+  {
+   "name": "Prefect",
+   "value_usd_b": 0.11,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "prefecthq"
+   ],
+   "projects": {
+    "prefecthq/prefect": "Prefect"
+   },
+   "why": "No public value found; a small number only to keep the order, all well below the 20th company"
+  },
+  {
+   "name": "Nx",
+   "value_usd_b": 0.1,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "nrwl"
+   ],
+   "projects": {
+    "nrwl/nx": "Nx"
+   },
+   "why": "No public value found; a small number only to keep the order, all well below the 20th company"
+  },
+  {
+   "name": "Plotly",
+   "value_usd_b": 0.09,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "plotly"
+   ],
+   "projects": {
+    "plotly/dash": "Dash",
+    "plotly/plotly.py": "plotly.py"
+   },
+   "why": "No public value found; a small number only to keep the order, all well below the 20th company"
+  },
+  {
+   "name": "Serverless Inc",
+   "value_usd_b": 0.08,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "serverless"
+   ],
+   "projects": {
+    "serverless/serverless": "Serverless Framework"
+   },
+   "why": "No public value found; a small number only to keep the order, all well below the 20th company"
+  },
+  {
+   "name": "Traefik Labs",
+   "value_usd_b": 0.075,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "traefik"
+   ],
+   "projects": {
+    "traefik/traefik": "Traefik"
+   },
+   "why": "No public value found; a small number only to keep the order, all well below the 20th company"
+  },
+  {
+   "name": "Cocos",
+   "value_usd_b": 0.072,
+   "as_of": "Nov 2025",
+   "owners": [
+    "cocos"
+   ],
+   "projects": {
+    "cocos/cocos-engine": "Cocos Engine"
+   }
+  },
+  {
+   "name": "Software Mansion",
+   "value_usd_b": 0.064,
+   "as_of": "18 Dec 2026",
+   "owners": [
+    "software-mansion"
+   ],
+   "projects": {}
+  }
+ ],
+ "checked": {
+  "alamofire": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "alasql": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "ankitects": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "antennapod": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "apache": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "arc53": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "argoproj": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "aunetx": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "axios": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "beekeeper-studio": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "bkaradzic": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "brndnmtthws": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "bytebase": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "cabaletta": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "canner": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "carbonphp": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "career-ops-hq": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "catchorg": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "celery": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "cert-manager": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "codewhale-hq": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "codex-team": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "composer": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "coredns": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "corsairdev": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "cri-o": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "cython": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "d2lang": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "danielmiessler": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "defold": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "dmlc": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "dragonflydb": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "ebookfoundation": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "emberjs": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "envoyproxy": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "falsy": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "farama-foundation": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "fastlane": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "felangel": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "firstcontributions": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "flagsmith": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "flameshot-org": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "fluent": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "freshrss": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "getgrav": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "ghostfolio": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "gin-gonic": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "gitbutlerapp": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "go-git": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "go-gitea": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "gofiber": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "gofr-dev": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "goreleaser": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "graphql": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "grommet": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "hassanasad": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "helm": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "holistics": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "holoviz": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "ianstormtaylor": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "imagemagick": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "imanneo": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "immichframe": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "ironlanguages": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "isomorphic-git": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "istio": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "jcubic": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "jdx": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "jellyfin": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "johnfanv2": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "keepassxreboot": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "keploy": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "kubernetes": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "kubevirt": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "labstack": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "lancedb": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "lazyvim": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "libuv": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "likec4": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "linkerd": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "lldap": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "logseq": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "mapstermapper": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "marimo-team": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "mealie-recipes": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "metallb": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "mrdoob": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "mudblazor": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "multica-ai": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "nativescript": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "neogitorg": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "nestjs": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "nextai-translator": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "ng-zorro": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "nlohmann": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "o3de": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "ohmyzsh": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "onevcat": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "onnx": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "openapitools": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "openatx": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "orchardcms": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "oxc-project": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "pixijs": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "pnpm": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "pointcloudlibrary": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "preactjs": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "prefix-dev": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "premake": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "prometheus": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "prowler-cloud": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "psf": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "pylint-dev": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "pymc-devs": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "pyodide": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "python-pillow": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "qwikdev": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "radareorg": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "ratatui": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "rclone": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "reactivex": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "realm": "SwiftLint is a community project in Realm's old account",
+  "rollup": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "rrousselgit": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "rt-thread": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "rtk-ai": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "sfttech": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "sigmahq": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "significant-gravitas": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "siyuan-note": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "skylot": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "solidjs": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "stride3d": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "super-productivity": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "superradcompany": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "sveltejs": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "thewidlarzgroup": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "thu-ml": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "tisfeng": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "tlaplus": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "tokio-rs": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "tortoise": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "truffleruby": "Oracle stopped backing TruffleRuby in January 2026, before the merge",
+  "tryghost": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "typeorm": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "valkey-io": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "vimeo": "Psalm is only hosted in Vimeo's account; Vimeo staff do not work on it",
+  "vitessio": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "vuejs": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "vuetifyjs": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "wezterm": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "winsw": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "xournalpp": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "xtool-org": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "yiisoft": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "yorukot": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "youki-dev": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "zeromicro": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)"
+ }
+}
