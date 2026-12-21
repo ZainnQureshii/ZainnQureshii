@@ -12,7 +12,30 @@ I work with coding agents as a team rather than one at a time. A single agent tr
 
 **Portal.io.** A proposal building tool that thousands of people use to put an offer in front of a client and get paid for it. Five years on the product, and on the current codebase I have more commits than anyone else on the team. The proposal surface is mine end to end: the client facing link, the payment schedule attached to it, and the AI builder that drafts the proposal in the first place.
 
-**Open source.** I also contribute to the open source projects the industry builds on, a lot of it close to my frontend roots in Angular, Ant Design, three.js and Playwright. Outside the frontend I have changes merged in NestJS and Gin on the server side, and in tools like Traefik, Docling, code-server and rclone. Meta is where I have the most, in React Native and zstd, and folly, Faiss, BoTorch and PyTorch3D, which landed through Meta's internal review. Google, Microsoft, Apple and Amazon have merged my work too, in Closure Compiler, the .NET runtime, SwiftNIO and the AWS CDK. GitHub has merged it in Spec Kit and Awesome Copilot, and one of my fixes is in the GitHub Docs as well.
+**Open source.** I also contribute to the open source projects the industry builds on. These companies have merged my work:
+
+<!-- open-source-companies:start -->
+- **Apple**: SwiftNIO, FoundationDB, Containerization, Swift Protobuf
+- **Google**: Angular, Closure Compiler, Firebase, OR-Tools
+- **NVIDIA**: Warp, SkillSpector
+- **Microsoft**: VS Code, the .NET runtime, Playwright, WSL
+- **Amazon**: AWS CDK, LLRT
+- **Meta**: React Native, zstd, folly, Faiss, PyTorch3D (some landed through Meta's internal review)
+- **GitHub**: Spec Kit, Awesome Copilot, GitHub Docs
+- **Tencent**: PuerTS
+- **IBM**: Docling
+- **Airbnb**: Lottie for iOS
+- **Ant Group**: Ant Design
+- **ClickHouse**: ClickHouse
+- **Hugging Face**: Datasets, LeRobot
+- **Grafana Labs**: k6, Loki, Alloy
+- **OutSystems**: Ionic Framework
+- **Lightning AI**: PyTorch Lightning
+- **Expo**: Expo
+- **Netlify**: Gatsby
+- **Rapid7**: Metasploit
+- **Aqua Security**: Trivy
+<!-- open-source-companies:end -->
 
 <p align="center">
   <a href="https://github.com/ZainnQureshii/ZainnQureshii/blob/main/MERGED.md"><img src="https://img.shields.io/badge/Open%20Source%20Contributor-30363D?style=for-the-badge&amp;logo=opensourceinitiative&amp;logoColor=white" height="28" alt="Open Source Contributor"></a>
