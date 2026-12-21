@@ -1,4 +1,6 @@
 name: Update merged PR count
+# The app names its own run, so it follows that run and no other.
+run-name: ${{ github.event_name == 'workflow_dispatch' && inputs.request != '' && format('Update merged PR count ({0})', inputs.request) || 'Update merged PR count' }}
 
 'on':
   push:
@@ -11,6 +13,18 @@ name: Update merged PR count
         description: Write the new count also if it is lower than the badge
         type: boolean
         default: false
+      update_companies:
+        description: Also check the Open source company list in README.md; it changes only when a company ranks in (the Update OSS Count app sets this)
+        type: boolean
+        default: false
+      new_companies:
+        description: JSON from the app's lookup of GitHub accounts not yet in companies.json (empty for none)
+        type: string
+        default: ''
+      request:
+        description: A name for this run, so the app that started it can find it (empty when started by hand)
+        type: string
+        default: ''
 
 concurrency:
   group: update-merged
@@ -31,6 +45,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           ALLOW_LOWER: ${{ github.event_name == 'workflow_dispatch' && inputs.allow_lower }}
+          UPDATE_COMPANIES: ${{ github.event_name == 'workflow_dispatch' && inputs.update_companies }}
+          NEW_COMPANIES: ${{ github.event_name == 'workflow_dispatch' && inputs.new_companies || '' }}
         run: |
           python3 - <<'PY'
           import csv
@@ -182,6 +198,233 @@ jobs:
               return replace_once(text, pattern, lambda m: f"{m[1]}{len(rows)}{m[2]}{''.join(rows)}", heading)
 
 
+          # The Open source company list in README.md. Only the Update OSS Count app asks for it (update_companies),
+          # so nothing else changes the list. Ranking and names come from companies.json; the app's lookup of a new
+          # GitHub account arrives in new_companies and is checked here before it is saved.
+          COMPANIES_PATH = Path(".github/data/companies.json")
+          LIST_START = "<!-- open-source-companies:start -->"
+          LIST_END = "<!-- open-source-companies:end -->"
+          OWNER = re.compile(r"[a-z0-9][a-z0-9-]{0,38}")
+          SAFE_NAME = re.compile(r"[A-Za-z0-9][A-Za-z0-9 .&'+#-]{0,39}")
+          SAFE_NOTE = re.compile(r"[A-Za-z0-9][A-Za-z0-9 .,'-]{0,79}")
+          SAFE_DATE = re.compile(r"[A-Za-z0-9 ,-]{1,20}")
+          VERDICTS = {"company", "not_company", "weak_tie", "too_small"}
+
+
+          def fail(message):
+              raise SystemExit(f"companies.json: {message}")
+
+
+          def plain(text, limit):
+              return " ".join(str(text).split())[:limit]
+
+
+          def md(text):
+              return re.sub(r"([\\`*_{}\[\]<>()#+!|~])", r"\\\1", text)
+
+
+          def check_companies(data):
+              if not isinstance(data.get("limit"), int) or not 1 <= data["limit"] <= 50:
+                  fail("limit must be 1 to 50")
+              if not isinstance(data.get("intro"), str) or not data["intro"].strip() or "\n" in data["intro"]:
+                  fail("intro must be one line")
+              names, owners = set(), {}
+              for c in data["companies"]:
+                  name = c.get("name")
+                  if not isinstance(name, str) or not SAFE_NAME.fullmatch(name) or name.lower() in names:
+                      fail(f"bad or repeated name {name!r}")
+                  names.add(name.lower())
+                  value, after = c.get("value_usd_b"), c.get("placed_after")
+                  if value is None:
+                      if not isinstance(after, str):
+                          fail(f"{name} needs value_usd_b or placed_after")
+                  elif isinstance(value, bool) or not isinstance(value, (int, float)) or not 0 < value <= 100000:
+                      fail(f"{name} has a bad value_usd_b")
+                  if not c.get("owners"):
+                      fail(f"{name} has no owners")
+                  for owner in c["owners"]:
+                      if not isinstance(owner, str) or not OWNER.fullmatch(owner) or owner in owners:
+                          fail(f"{name} has a bad or repeated owner {owner!r}")
+                      owners[owner] = name
+                  if not isinstance(c.get("projects"), dict):
+                      fail(f"{name} projects must be an object")
+                  for repo, shown in c["projects"].items():
+                      if repo != repo.lower() or repo.split("/")[0] not in c["owners"] or not re.fullmatch(REPO, repo):
+                          fail(f"{name} project {repo!r} is not under its owners")
+                      if not isinstance(shown, str) or not SAFE_NAME.fullmatch(shown):
+                          fail(f"{name} project name {shown!r} is not allowed")
+                  if "note" in c and not (isinstance(c["note"], str) and SAFE_NOTE.fullmatch(c["note"])):
+                      fail(f"{name} note is not allowed")
+              for c in data["companies"]:
+                  if c.get("value_usd_b") is None and c["placed_after"].lower() not in names:
+                      fail(f"{c['name']} is placed after an unknown company")
+              if not isinstance(data.get("checked"), dict):
+                  fail("checked must be an object")
+              for owner, reason in data["checked"].items():
+                  if not OWNER.fullmatch(owner) or owner in owners or not isinstance(reason, str):
+                      fail(f"checked entry {owner!r} is bad or also a company owner")
+              return owners
+
+
+          def ranked(companies):
+              order = sorted((c for c in companies if c.get("value_usd_b") is not None),
+                             key=lambda c: -c["value_usd_b"])
+              waiting = [c for c in companies if c.get("value_usd_b") is None]
+              while waiting:
+                  placed = [c for c in waiting
+                            if any(o["name"].lower() == c["placed_after"].lower() for o in order)]
+                  if not placed:
+                      fail("placed_after entries form a loop")
+                  for c in placed:
+                      at = next(i for i, o in enumerate(order) if o["name"].lower() == c["placed_after"].lower())
+                      order.insert(at + 1, c)
+                      waiting.remove(c)
+              return order
+
+
+          class BadItem(Exception):
+              """One answer item the checks refuse: it is skipped, so its account waits for the next lookup."""
+
+
+          def apply_lookup(data, raw, counts):
+              """Adds what the app's lookup found about GitHub accounts not yet in companies.json. The answer as a whole must
+              be a JSON list of at most 30; one item that fails a check is skipped and the good items are still saved."""
+              if not raw.strip():
+                  return []
+              try:
+                  items = json.loads(raw)
+              except json.JSONDecodeError:
+                  fail("new_companies is not JSON")
+              if not isinstance(items, list) or len(items) > 30:
+                  fail("new_companies must be a list of at most 30")
+              merged_owners = {repo.split("/")[0] for repo in counts}
+              changes = []
+              for item in items:
+                  try:
+                      change = apply_item(data, item, counts, merged_owners)
+                  except BadItem as e:
+                      print(f"::warning::Company list: skipped one lookup answer: {e}")
+                      continue
+                  if change:
+                      changes.append(change)
+              check_companies(data)
+              return changes
+
+
+          def apply_item(data, item, counts, merged_owners):
+              """Checks one answer item and applies it; returns the change made, or None. Nothing changes before it passes."""
+              owners = check_companies(data)
+              if not isinstance(item, dict):
+                  raise BadItem("an item is not an object")
+              owner = str(item.get("owner", "")).lower()
+              verdict = item.get("verdict")
+              reason = plain(item.get("reason", ""), 200)
+              if not OWNER.fullmatch(owner) or owner not in merged_owners:
+                  print(f"Company list: skipped {owner[:40]!r}, it has no merged PR")
+                  return None
+              if owner in owners or owner in data["checked"]:
+                  return None  # another run already added it
+              if not isinstance(verdict, str) or verdict not in VERDICTS:
+                  raise BadItem(f"{owner}: verdict {str(verdict)[:40]!r} is not allowed")
+              if verdict != "company":
+                  data["checked"][owner] = f"{verdict}: {reason}"
+                  return f"checked {owner}: {verdict}"
+              name = item.get("company")
+              if not isinstance(name, str) or not SAFE_NAME.fullmatch(name):
+                  raise BadItem(f"{owner}: company name {str(name)[:40]!r} is not allowed")
+              projects = {}
+              raw_projects = item.get("projects")
+              for repo, shown in (raw_projects.items() if isinstance(raw_projects, dict) else []):
+                  repo = str(repo).lower()
+                  if repo in counts and repo.split("/")[0] == owner and isinstance(shown, str) \
+                          and SAFE_NAME.fullmatch(shown) and len(projects) < 4:
+                      projects[repo] = shown
+              same = next((c for c in data["companies"] if c["name"].lower() == name.lower()), None)
+              if same:
+                  # A known company with one more GitHub account: keep its value, add the account's projects.
+                  same["owners"].append(owner)
+                  same["projects"].update(projects)
+                  return f"{owner} belongs to {same['name']}"
+              value = item.get("value_usd_b")
+              top = max(c["value_usd_b"] for c in data["companies"] if c.get("value_usd_b") is not None)
+              if isinstance(value, bool) or not isinstance(value, (int, float)) or not 0 < value <= top:
+                  raise BadItem(f"{name} has a bad value_usd_b (above {top} billion USD or not a number)")
+              as_of = item.get("as_of")
+              # 7: a JSON null or a number is not a date
+              if not isinstance(as_of, str) or not SAFE_DATE.fullmatch(as_of):
+                  raise BadItem(f"{name} has a bad as_of")
+              data["companies"].append({"name": name, "value_usd_b": value, "as_of": as_of,
+                                        "owners": [owner], "projects": projects, "why": reason})
+              return f"new company {name} ({value} billion USD, {as_of})"
+
+
+          def company_lines(data, counts):
+              lines = []
+              for c in ranked(data["companies"]):
+                  repos = [repo for repo in counts if repo.split("/")[0] in c["owners"]]
+                  if not repos:
+                      continue
+                  names = []
+                  for repo, shown in c["projects"].items():
+                      if repo in counts and shown not in names:
+                          names.append(shown)
+                  if not names:
+                      repos.sort(key=lambda repo: (-counts[repo], repo))
+                      names = [repo.split("/")[1] for repo in repos[:4]]
+                  note = f" ({md(c['note'])})" if c.get("note") else ""
+                  lines.append(f"- **{md(c['name'])}**: {', '.join(md(n) for n in names)}{note}")
+                  if len(lines) == data["limit"]:
+                      break
+              return lines
+
+
+          BULLET = re.compile(r"- \*\*(.+?)\*\*:")
+
+
+          def shown_lines(readme):
+              """The bullets on the profile now, by company name without backslashes; None before the first list."""
+              found = re.search("(?s)" + re.escape(LIST_START) + r"(.*?)" + re.escape(LIST_END), readme)
+              if found is None:
+                  return None
+              return {unescaped(m[1]): line for line in found[1].splitlines() if (m := BULLET.match(line))}
+
+
+          def unescaped(name):
+              """A company name with Markdown backslashes removed, so `C\\+\\+ Labs` and `C++ Labs` match."""
+              return re.sub(r"\\(.)", r"\1", name)
+
+
+          def replace_company_list(readme, intro, lines):
+              block = f"{LIST_START}\n" + "\n".join(lines) + f"\n{LIST_END}"
+              if LIST_START in readme:
+                  pattern = "(?s)" + re.escape(LIST_START) + r".*?" + re.escape(LIST_END)
+                  return replace_once(readme, pattern, lambda m: block, "company list")
+              # First run: the old Open source paragraph becomes the intro line and the list.
+              return replace_once(readme, r"(?m)^\*\*Open source\.\*\*.*$", lambda m: f"{intro}\n\n{block}",
+                                  "Open source paragraph")
+
+
+          def update_companies(readme, counts):
+              data = json.loads(COMPANIES_PATH.read_text(encoding="utf-8"))
+              check_companies(data)
+              changes = apply_lookup(data, os.environ.get("NEW_COMPANIES", ""), counts)
+              for change in changes:
+                  print(f"Company list: {change}")
+              text = json.dumps(data, indent=1, ensure_ascii=False) + "\n"
+              if text != COMPANIES_PATH.read_text(encoding="utf-8"):
+                  COMPANIES_PATH.write_text(text, encoding="utf-8")
+              lines = company_lines(data, counts)
+              print(f"Company list: {len(lines)} companies")
+              shown = shown_lines(readme)
+              if shown is not None:
+                  names = [unescaped(BULLET.match(line)[1]) for line in lines]
+                  if set(names) <= set(shown):
+                      print("Company list: no company ranks in, the profile list stays as it is")
+                      return readme
+                  lines = [shown.get(name, line) for name, line in zip(names, lines)]
+              return replace_company_list(readme, data["intro"], lines)
+
+
           def main():
               landings = read_internal()
               start = datetime(2008, 1, 1, tzinfo=timezone.utc)
@@ -201,6 +444,12 @@ jobs:
               new_readme = replace_once(
                   readme, BADGE, lambda m: f"{m[1]}{total}{m[3]}{total}{m[5]}", "README badge"
               )
+              if os.environ.get("UPDATE_COMPANIES") == "true":
+                  counts = {}
+                  repos = [PR_URL.fullmatch(item["html_url"])[1] for item in merged] + [row["repo"] for row in internal]
+                  for repo in repos:
+                      counts[repo.lower()] = counts.get(repo.lower(), 0) + 1
+                  new_readme = update_companies(new_readme, counts)
               new_merged = replace_once(
                   merged_text, r"(?m)^\*\*Total: [0-9]+\*\* \([0-9]+ merged on GitHub, [0-9]+ landed through ",
                   f"**Total: {total}** ({len(merged)} merged on GitHub, {len(internal)} landed through ",
@@ -224,7 +473,8 @@ jobs:
       - name: Commit and push the update
         shell: bash
         run: |
-          if git diff --quiet -- README.md MERGED.md; then
+          files=(README.md MERGED.md .github/data/companies.json)
+          if git diff --quiet -- "${files[@]}"; then
             age=$(( ($(date +%s) - $(git log -1 --format=%ct)) / 86400 ))
             if [ "$age" -lt 45 ]; then
               echo "No change."
@@ -238,5 +488,5 @@ jobs:
           fi
           git -c user.name="github-actions[bot]" \
             -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-            commit "${options[@]}" -m "$message" -- README.md MERGED.md
+            commit "${options[@]}" -m "$message" -- "${files[@]}"
           git push origin HEAD:refs/heads/main
