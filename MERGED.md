@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 298** (283 merged on GitHub, 15 landed through the project's internal review).
+**Total: 299** (284 merged on GitHub, 15 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -27,10 +27,11 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (283)
+## Merged on GitHub (284)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-21 | [cvat-ai/cvat#11512](https://github.com/cvat-ai/cvat/pull/11512) | Fix profile creation when no default is set |
 | 2026-12-21 | [google/adk-go#3030](https://github.com/google/adk-go/pull/3030) | docs(examples): explain Responses console streaming defaults |
 | 2026-12-21 | [google/syzkaller#8332](https://github.com/google/syzkaller/pull/8332) | docs: fix example configs rejected by the config parser |
 | 2026-12-21 | [awslabs/llrt#2025](https://github.com/awslabs/llrt/pull/2025) | docs: fix the SAM container example build and test steps |
