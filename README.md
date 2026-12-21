@@ -26,6 +26,7 @@ I work with coding agents as a team rather than one at a time. A single agent tr
 - **IBM**: Docling
 - **Airbnb**: Lottie for iOS
 - **Ant Group**: Ant Design
+- **Datadog**: Tantivy
 - **ClickHouse**: ClickHouse
 - **Hugging Face**: Datasets, LeRobot
 - **Grafana Labs**: k6, Loki, Alloy
@@ -33,8 +34,7 @@ I work with coding agents as a team rather than one at a time. A single agent tr
 - **Lightning AI**: PyTorch Lightning
 - **Expo**: Expo
 - **Netlify**: Gatsby
-- **Rapid7**: Metasploit
-- **Aqua Security**: Trivy
+- **Preferred Networks**: Optuna
 <!-- open-source-companies:end -->
 
 <p align="center">

@@ -428,9 +428,12 @@
    "value_usd_b": 73.3,
    "as_of": "18 Dec 2026",
    "owners": [
-    "datadog"
+    "datadog",
+    "quickwit-oss"
    ],
-   "projects": {}
+   "projects": {
+    "quickwit-oss/tantivy": "Tantivy"
+   }
   },
   {
    "name": "Xiaomi",
@@ -771,6 +774,18 @@
     "software-mansion"
    ],
    "projects": {}
+  },
+  {
+   "name": "Preferred Networks",
+   "value_usd_b": 1.9,
+   "as_of": "Dec 2024",
+   "owners": [
+    "optuna"
+   ],
+   "projects": {
+    "optuna/optuna": "Optuna"
+   },
+   "why": "Preferred Networks still develops and maintains Optuna and announced Optuna v5.0 in a press release on 7 Sep 2026; the private value is the Multiples.vc estimate from its Dec 2024 round, and other est"
   }
  ],
  "checked": {
@@ -931,6 +946,7 @@
   "yiisoft": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
   "yorukot": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
   "youki-dev": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
-  "zeromicro": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)"
+  "zeromicro": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
+  "velero-io": "not_company: Broadcom gave Velero to the CNCF Sandbox (announced at KubeCon EU in March 2026, confirmed on the Velero blog on 30 Jul 2026), so a foundation with vendor-neutral governance now runs it and Broadcom n"
  }
 }
