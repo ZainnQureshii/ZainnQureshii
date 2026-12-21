@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 290** (275 merged on GitHub, 15 landed through the project's internal review).
+**Total: 292** (277 merged on GitHub, 15 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -27,10 +27,12 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (275)
+## Merged on GitHub (277)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-21 | [Tencent/puerts#2389](https://github.com/Tencent/puerts/pull/2389) | docs(unity): fix WebGL package links and local install steps |
+| 2026-12-21 | [Tencent/puerts#2388](https://github.com/Tencent/puerts/pull/2388) | docs: fix dead changelog and known issues links in README |
 | 2026-12-20 | [apple/containerization#1067](https://github.com/apple/containerization/pull/1067) | Fix the Swift 6 examples in the CloudHypervisor README |
 | 2026-12-20 | [awslabs/llrt#2024](https://github.com/awslabs/llrt/pull/2024) | docs: fix the local SAM container example URL |
 | 2026-12-20 | [google/go-github#4813](https://github.com/google/go-github/pull/4813) | docs: Use the built-in organization iterator |
