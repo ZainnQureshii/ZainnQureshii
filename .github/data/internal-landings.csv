@@ -14,3 +14,4 @@ date,organization,repo,number,title,commit
 2026-11-16,Meta,meta/memlab,177,fix(e2e): fall back to the built-in synthesizers when plugin discovery finds none,a9891dd21fde59ea8cca90ab1b1d71bf09bc363a
 2026-11-12,Meta,facebookresearch/faiss,5882,Fix pack_bitstrings with NumPy bit widths,65a4e3880ece1494c9d79e06f886c89810a1f85a
 2026-11-10,GitHub,github/docs,46876,Fix variable examples in reusable content docs,e38b7f35ef5ae31db6d918a44083c75745b03a88
+2026-12-21,Meta,meta/idb,1003,Quote gzip and gunzip paths with shlex.quote,936546e4243c8277703c508dfcb74304aa154d2c
