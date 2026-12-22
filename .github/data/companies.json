@@ -948,6 +948,7 @@
   "youki-dev": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
   "zeromicro": "not a company, a weak tie, or too small for the list (checked 21 Dec 2026)",
   "velero-io": "not_company: Broadcom gave Velero to the CNCF Sandbox (announced at KubeCon EU in March 2026, confirmed on the Velero blog on 30 Jul 2026), so a foundation with vendor-neutral governance now runs it and Broadcom n",
-  "cvat-ai": "too_small: CVAT is owned and run by CVAT.ai Corporation, which spun out of Intel and raised a seed round of about 2.5M USD in October 2026, but I found no valuation (Caplight hides it behind a sign-up wall; sour"
+  "cvat-ai": "too_small: CVAT is owned and run by CVAT.ai Corporation, which spun out of Intel and raised a seed round of about 2.5M USD in October 2026, but I found no valuation (Caplight hides it behind a sign-up wall; sour",
+  "espeak-ng": "not_company: eSpeak NG is a volunteer community project that Reece Dunn started as a fork of eSpeak; no company owns or runs it, and the only other parties found are downstream packagers (Debian, Fedora, a Chromiu"
  }
 }
