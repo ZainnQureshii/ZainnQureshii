@@ -1,16 +1,17 @@
 # Merged open source pull requests
 
-**Total: 305** (290 merged on GitHub, 15 landed through the project's internal review).
+**Total: 307** (291 merged on GitHub, 16 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
 GitHub Docs team landed one fix in its own pull request with me as co-author. Each internal landing
 below links to the commit that landed.
 
-## Landed through internal review (15)
+## Landed through internal review (16)
 
 | Landed | Organization | Pull request | Title | Landed commit |
 |---|---|---|---|---|
+| 2026-12-21 | Meta | [meta/idb#1003](https://github.com/meta/idb/pull/1003) | Quote gzip and gunzip paths with shlex.quote | [936546e](https://github.com/meta/idb/commit/936546e4243c8277703c508dfcb74304aa154d2c) |
 | 2026-12-16 | Meta | [meta-pytorch/torchrec#5250](https://github.com/meta-pytorch/torchrec/pull/5250) | Honor dtype for MLP's swish_layernorm activation | [e515d68](https://github.com/meta-pytorch/torchrec/commit/e515d68f2fbdac518775aa6aa14197da819e0bf6) |
 | 2026-12-10 | Meta | [meta/time#614](https://github.com/meta/time/pull/614) | ntpcheck: fail when signfile cannot read the input | [b8ef719](https://github.com/meta/time/commit/b8ef719a4987a1319247eaaf8bfe859f386b2c4b) |
 | 2026-12-09 | Meta | [meta/igl#461](https://github.com/meta/igl/pull/461) | igl \| vulkan \| Fix maximum mip levels for 3D textures in Texture::create() | [2c283b3](https://github.com/meta/igl/commit/2c283b3c2dd6b92f2438132535e23627606a189e) |
@@ -27,10 +28,11 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (290)
+## Merged on GitHub (291)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-22 | [microsoft/mimalloc#1554](https://github.com/microsoft/mimalloc/pull/1554) | Fix the version in the CMake find_package example |
 | 2026-12-22 | [firebase/firebase-ios-sdk#17290](https://github.com/firebase/firebase-ios-sdk/pull/17290) | [Docs] Fix the open issues link in SwiftPackageManager.md |
 | 2026-12-21 | [google/adk-go#3026](https://github.com/google/adk-go/pull/3026) | docs(workflow): clarify which samples require a Gemini API key |
 | 2026-12-21 | [Azure/azure-cli#34604](https://github.com/Azure/azure-cli/pull/34604) | {Docs} Fix #14655: Correct the Python requirement for contributor setup |
