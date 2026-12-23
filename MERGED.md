@@ -1,16 +1,17 @@
 # Merged open source pull requests
 
-**Total: 313** (297 merged on GitHub, 16 landed through the project's internal review).
+**Total: 314** (297 merged on GitHub, 17 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
 GitHub Docs team landed one fix in its own pull request with me as co-author. Each internal landing
 below links to the commit that landed.
 
-## Landed through internal review (16)
+## Landed through internal review (17)
 
 | Landed | Organization | Pull request | Title | Landed commit |
 |---|---|---|---|---|
+| 2026-12-22 | Meta | [meta/Ax#5338](https://github.com/meta/Ax/pull/5338) | Fix row offset in SobolSensitivity second order bootstrap indices | [c0aefa1](https://github.com/meta/Ax/commit/c0aefa11b92f650e24bb91e9287805dee1cdbbe4) |
 | 2026-12-21 | Meta | [meta/idb#1003](https://github.com/meta/idb/pull/1003) | Quote gzip and gunzip paths with shlex.quote | [936546e](https://github.com/meta/idb/commit/936546e4243c8277703c508dfcb74304aa154d2c) |
 | 2026-12-16 | Meta | [meta-pytorch/torchrec#5250](https://github.com/meta-pytorch/torchrec/pull/5250) | Honor dtype for MLP's swish_layernorm activation | [e515d68](https://github.com/meta-pytorch/torchrec/commit/e515d68f2fbdac518775aa6aa14197da819e0bf6) |
 | 2026-12-10 | Meta | [meta/time#614](https://github.com/meta/time/pull/614) | ntpcheck: fail when signfile cannot read the input | [b8ef719](https://github.com/meta/time/commit/b8ef719a4987a1319247eaaf8bfe859f386b2c4b) |
