@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 312** (296 merged on GitHub, 16 landed through the project's internal review).
+**Total: 313** (297 merged on GitHub, 16 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -28,10 +28,11 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (296)
+## Merged on GitHub (297)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-23 | [google/libphonenumber#4132](https://github.com/google/libphonenumber/pull/4132) | Correct the as-you-type output in the README example |
 | 2026-12-22 | [microsoft/tgrep#243](https://github.com/microsoft/tgrep/pull/243) | Document the Rust 1.88 minimum for checkout installs and builds |
 | 2026-12-22 | [Tencent/libpag#3889](https://github.com/Tencent/libpag/pull/3889) | Update the stale Metal screenshot test notes in the test rules |
 | 2026-12-22 | [Azure/Azure-Sentinel#16026](https://github.com/Azure/Azure-Sentinel/pull/16026) | Fix the deploy buttons and images in the Jira Audit playbook guides |
