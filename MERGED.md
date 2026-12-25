@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 323** (306 merged on GitHub, 17 landed through the project's internal review).
+**Total: 324** (307 merged on GitHub, 17 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -29,10 +29,11 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (306)
+## Merged on GitHub (307)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-25 | [dotnet/iot#2663](https://github.com/dotnet/iot/pull/2663) | Fix negative temperatures in Am2320 |
 | 2026-12-25 | [chinabugotech/hutool#4409](https://github.com/chinabugotech/hutool/pull/4409) | fix: resolve nested generic types in JSON bean fields |
 | 2026-12-25 | [microsoft/ResearchStudio#71](https://github.com/microsoft/ResearchStudio/pull/71) | docs(idea-spark): fix two dead links in the runbook and the schema notes |
 | 2026-12-24 | [NVlabs/Sana#635](https://github.com/NVlabs/Sana/pull/635) | docs: fix Diffusers links in the 8-bit Sana guide |
