@@ -951,6 +951,7 @@
   "cvat-ai": "too_small: CVAT is owned and run by CVAT.ai Corporation, which spun out of Intel and raised a seed round of about 2.5M USD in October 2026, but I found no valuation (Caplight hides it behind a sign-up wall; sour",
   "espeak-ng": "not_company: eSpeak NG is a volunteer community project that Reece Dunn started as a fork of eSpeak; no company owns or runs it, and the only other parties found are downstream packagers (Debian, Fedora, a Chromiu",
   "namhyung": "not_company: uftrace sits in Namhyung Kim's personal GitHub account and is run by him with community contributors, and no source names a company that owns or backs it now (GitHub repo, LPC 2017 bio, ecosyste.ms).",
-  "pathofbuildingcommunity": "not_company: Path of Building Community is a volunteer community fork of Openarl's Path of Building (formerly the LocalIdentity fork), run by Path of Exile players with no company behind it (sources: https://www.d"
+  "pathofbuildingcommunity": "not_company: Path of Building Community is a volunteer community fork of Openarl's Path of Building (formerly the LocalIdentity fork), run by Path of Exile players with no company behind it (sources: https://www.d",
+  "chinabugotech": "too_small: Several Chinese developer reports (Tencent Cloud developer community, cnblogs, CSDN) say Bugotech (不够科技, Guizhou) bought Hutool in 2024 and still runs it; the Maven listing names a bugotech.cn develop"
  }
 }
