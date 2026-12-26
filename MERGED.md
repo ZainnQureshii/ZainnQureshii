@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 329** (312 merged on GitHub, 17 landed through the project's internal review).
+**Total: 330** (313 merged on GitHub, 17 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -29,10 +29,11 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (312)
+## Merged on GitHub (313)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-26 | [namhyung/uftrace#2088](https://github.com/namhyung/uftrace/pull/2088) | mcount: Do not split UTF-8 characters in long strings |
 | 2026-12-26 | [microsoft/FLAML#1749](https://github.com/microsoft/FLAML/pull/1749) | fix: keep the full learner name in get_output_from_log |
 | 2026-12-26 | [dotnet/roslynator#1887](https://github.com/dotnet/roslynator/pull/1887) | Link the CLI SDK requirements before the install command in README |
 | 2026-12-26 | [mattermost/mattermost#38746](https://github.com/mattermost/mattermost/pull/38746) | Use mmctl in bot account conversion instructions |
