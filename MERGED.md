@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 326** (309 merged on GitHub, 17 landed through the project's internal review).
+**Total: 327** (310 merged on GitHub, 17 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -29,10 +29,11 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (309)
+## Merged on GitHub (310)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-26 | [mattermost/mattermost#38746](https://github.com/mattermost/mattermost/pull/38746) | Use mmctl in bot account conversion instructions |
 | 2026-12-26 | [mingrammer/diagrams#1281](https://github.com/mingrammer/diagrams/pull/1281) | docs: explain how custom icon paths resolve with a subdirectory filename |
 | 2026-12-25 | [GoogleCloudPlatform/scion#7900](https://github.com/GoogleCloudPlatform/scion/pull/7900) | fix(hub): check digest-pinned images by their digest |
 | 2026-12-25 | [dotnet/iot#2663](https://github.com/dotnet/iot/pull/2663) | Fix negative temperatures in Am2320 |
