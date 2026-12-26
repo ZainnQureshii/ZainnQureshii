@@ -786,6 +786,18 @@
     "optuna/optuna": "Optuna"
    },
    "why": "Preferred Networks still develops and maintains Optuna and announced Optuna v5.0 in a press release on 7 Sep 2026; the private value is the Multiples.vc estimate from its Dec 2024 round, and other est"
+  },
+  {
+   "name": "Mattermost",
+   "value_usd_b": 0.32,
+   "as_of": "19 Jun 2019",
+   "owners": [
+    "mattermost"
+   ],
+   "projects": {
+    "mattermost/mattermost": "Mattermost"
+   },
+   "why": "The Mattermost project is owned and run by the private company Mattermost Inc, which has had no sale or new funding round since its 2019 Series B, when Forge Global put its value at about 323 million "
   }
  ],
  "checked": {
