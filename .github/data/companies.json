@@ -969,6 +969,7 @@
   "pathofbuildingcommunity": "not_company: Path of Building Community is a volunteer community fork of Openarl's Path of Building (formerly the LocalIdentity fork), run by Path of Exile players with no company behind it (sources: https://www.d",
   "chinabugotech": "too_small: Several Chinese developer reports (Tencent Cloud developer community, cnblogs, CSDN) say Bugotech (不够科技, Guizhou) bought Hutool in 2024 and still runs it; the Maven listing names a bugotech.cn develop",
   "mingrammer": "not_company: mingrammer is the personal GitHub account of MinJae Kwon, who created Diagrams; his profile lists Daangn as his employer, but no source shows Daangn or any other company owns or runs the project (gith",
-  "xbmc": "not_company: Kodi is run by the Kodi Foundation (formerly the XBMC Foundation), a US non-profit, and volunteers write the code, so it is a foundation and community project, not a company (sources: https://en.wikip"
+  "xbmc": "not_company: Kodi is run by the Kodi Foundation (formerly the XBMC Foundation), a US non-profit, and volunteers write the code, so it is a foundation and community project, not a company (sources: https://en.wikip",
+  "sequelize": "not_company: Sequelize is a community project run by volunteer maintainers and paid for by donations through Open Collective (fiscal host Open Source Collective), with no company owning or running it (opencollecti"
  }
 }
