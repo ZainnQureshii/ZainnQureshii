@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 336** (319 merged on GitHub, 17 landed through the project's internal review).
+**Total: 337** (320 merged on GitHub, 17 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -29,10 +29,11 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (319)
+## Merged on GitHub (320)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-27 | [google/vrooom#63](https://github.com/google/vrooom/pull/63) | fix(spirv): evaluate vector arithmetic in specialization constants |
 | 2026-12-27 | [NVIDIA/stdexec#2679](https://github.com/NVIDIA/stdexec/pull/2679) | Fix libdispatch bulk for negative shapes |
 | 2026-12-27 | [NVIDIA-NeMo/labs-molt#352](https://github.com/NVIDIA-NeMo/labs-molt/pull/352) | fix(sft): train nothing when max_len cuts off the last turn's reply |
 | 2026-12-27 | [awslabs/cli-agent-orchestrator#2065](https://github.com/awslabs/cli-agent-orchestrator/pull/2065) | fix(skills): keep the installed skill until its replacement is copied |
