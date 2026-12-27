@@ -52,11 +52,14 @@
    "as_of": "18 Dec 2026",
    "owners": [
     "nvidia",
-    "nvlabs"
+    "nvlabs",
+    "nvidia-nemo"
    ],
    "projects": {
     "nvidia/warp": "Warp",
-    "nvidia/skillspector": "SkillSpector"
+    "nvidia/skillspector": "SkillSpector",
+    "nvidia-nemo/labs-molt": "Molt",
+    "nvidia-nemo/automodel": "NeMo AutoModel"
    }
   },
   {
