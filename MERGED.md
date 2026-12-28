@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 356** (339 merged on GitHub, 17 landed through the project's internal review).
+**Total: 358** (341 merged on GitHub, 17 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -29,10 +29,12 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (339)
+## Merged on GitHub (341)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-28 | [microsoft/garnet#2552](https://github.com/microsoft/garnet/pull/2552) | [Config] Convert cluster-node-timeout to seconds when importing redis.conf |
+| 2026-12-28 | [spring-projects/spring-amqp#4001](https://github.com/spring-projects/spring-amqp/pull/4001) | Fix headers exchange name in Logback AmqpAppender |
 | 2026-12-28 | [Netflix/atlas#2082](https://github.com/Netflix/atlas/pull/2082) | document the JDK 17 build prerequisite |
 | 2026-12-28 | [github/explore#5507](https://github.com/github/explore/pull/5507) | Fix the repository link on the Transformers topic |
 | 2026-12-28 | [github/explore#5506](https://github.com/github/explore/pull/5506) | Fix the repository link on the Firefox topic |
