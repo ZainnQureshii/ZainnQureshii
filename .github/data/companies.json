@@ -14,6 +14,7 @@
    "projects": {
     "apple/swift-nio": "SwiftNIO",
     "apple/foundationdb": "FoundationDB",
+    "apple/container": "Container",
     "apple/containerization": "Containerization",
     "apple/swift-protobuf": "Swift Protobuf"
    }
