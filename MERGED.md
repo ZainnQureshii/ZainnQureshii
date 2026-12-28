@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 352** (335 merged on GitHub, 17 landed through the project's internal review).
+**Total: 353** (336 merged on GitHub, 17 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -29,10 +29,11 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (335)
+## Merged on GitHub (336)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-28 | [dotnet/MQTTnet#2308](https://github.com/dotnet/MQTTnet/pull/2308) | Fix TestApp README link and port 0 connections |
 | 2026-12-28 | [Tencent/cherry-markdown#2076](https://github.com/Tencent/cherry-markdown/pull/2076) | fix(previewer): toggle the clicked checkbox when the document has `[X]`, `*`, `+` or quoted tasks |
 | 2026-12-28 | [aws/cdk-blocks#2078](https://github.com/aws/cdk-blocks/pull/2078) | fix(bb-knowledge-base): read Bedrock's simplified metadata format in the local mock |
 | 2026-12-28 | [Tencent/AngelSlim#446](https://github.com/Tencent/AngelSlim/pull/446) | fix(speculative): resume data generation by saved sample id |
