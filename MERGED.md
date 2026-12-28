@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 347** (330 merged on GitHub, 17 landed through the project's internal review).
+**Total: 348** (331 merged on GitHub, 17 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -29,10 +29,11 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (330)
+## Merged on GitHub (331)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-28 | [awslabs/cli-agent-orchestrator#2087](https://github.com/awslabs/cli-agent-orchestrator/pull/2087) | fix(skills): let --force replace a skill in a mounted or linked store |
 | 2026-12-28 | [Tencent/cherry-markdown#2078](https://github.com/Tencent/cherry-markdown/pull/2078) | fix(emoji): render emoji names that contain a hyphen |
 | 2026-12-28 | [Tencent/puerts#2392](https://github.com/Tencent/puerts/pull/2392) | fix: run timers with the same delay in the order they were added |
 | 2026-12-27 | [GoogleCloudPlatform/knowledge-compiler#50](https://github.com/GoogleCloudPlatform/knowledge-compiler/pull/50) | fix(sync): pull shared patterns stored in subfolders |
