@@ -24,6 +24,7 @@ I work with coding agents as a team rather than one at a time. A single agent tr
 - **GitHub**: Spec Kit, Awesome Copilot, GitHub Docs
 - **Tencent**: PuerTS
 - **IBM**: Docling
+- **Netflix**: atlas
 - **Airbnb**: Lottie for iOS
 - **Ant Group**: Ant Design
 - **Datadog**: Tantivy
@@ -34,7 +35,6 @@ I work with coding agents as a team rather than one at a time. A single agent tr
 - **Lightning AI**: PyTorch Lightning
 - **Expo**: Expo
 - **Netlify**: Gatsby
-- **Preferred Networks**: Optuna
 <!-- open-source-companies:end -->
 
 <p align="center">
