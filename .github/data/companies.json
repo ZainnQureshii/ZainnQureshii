@@ -118,9 +118,12 @@
    "owners": [
     "broadcom",
     "vmware",
-    "vmware-tanzu"
+    "vmware-tanzu",
+    "spring-projects"
    ],
-   "projects": {}
+   "projects": {
+    "spring-projects/spring-amqp": "Spring AMQP"
+   }
   },
   {
    "name": "Meta",

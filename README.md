@@ -20,6 +20,7 @@ I work with coding agents as a team rather than one at a time. A single agent tr
 - **NVIDIA**: Warp, SkillSpector
 - **Microsoft**: VS Code, the .NET runtime, Playwright, WSL
 - **Amazon**: AWS CDK, LLRT
+- **Broadcom**: Spring AMQP
 - **Meta**: React Native, zstd, folly, Faiss, PyTorch3D (some landed through Meta's internal review)
 - **GitHub**: Spec Kit, Awesome Copilot, GitHub Docs
 - **Tencent**: PuerTS
@@ -34,7 +35,6 @@ I work with coding agents as a team rather than one at a time. A single agent tr
 - **OutSystems**: Ionic Framework
 - **Lightning AI**: PyTorch Lightning
 - **Expo**: Expo
-- **Netlify**: Gatsby
 <!-- open-source-companies:end -->
 
 <p align="center">
