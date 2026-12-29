@@ -975,6 +975,7 @@
   "mingrammer": "not_company: mingrammer is the personal GitHub account of MinJae Kwon, who created Diagrams; his profile lists Daangn as his employer, but no source shows Daangn or any other company owns or runs the project (gith",
   "xbmc": "not_company: Kodi is run by the Kodi Foundation (formerly the XBMC Foundation), a US non-profit, and volunteers write the code, so it is a foundation and community project, not a company (sources: https://en.wikip",
   "sequelize": "not_company: Sequelize is a community project run by volunteer maintainers and paid for by donations through Open Collective (fiscal host Open Source Collective), with no company owning or running it (opencollecti",
-  "boa-dev": "not_company: Boa is a community-run open source JavaScript engine written in Rust, kept up by volunteers in the boa-dev GitHub organisation, and no company owns it or runs it (sources: github.com/boa-dev and boajs"
+  "boa-dev": "not_company: Boa is a community-run open source JavaScript engine written in Rust, kept up by volunteers in the boa-dev GitHub organisation, and no company owns it or runs it (sources: github.com/boa-dev and boajs",
+  "mautic": "not_company: Mautic has been an independent community project since Acquia let it go in 2023: the Open Source Collective holds the trademark for the project and an elected Mautic Council runs it, according to maut"
  }
 }
