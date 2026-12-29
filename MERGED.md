@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 382** (364 merged on GitHub, 18 landed through the project's internal review).
+**Total: 383** (365 merged on GitHub, 18 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -30,10 +30,11 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (364)
+## Merged on GitHub (365)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-29 | [mautic/mautic#18525](https://github.com/mautic/mautic/pull/18525) | Accept Primary company mapping when Company Name is required |
 | 2026-12-29 | [microsoft/playwright#45102](https://github.com/microsoft/playwright/pull/45102) | fix(mcp): match the default port in wildcard port origins |
 | 2026-12-29 | [microsoft/vcpkg#56014](https://github.com/microsoft/vcpkg/pull/56014) | [vowpal-wabbit] Fix find_package(VowpalWabbit) |
 | 2026-12-29 | [microsoft/vcpkg#56036](https://github.com/microsoft/vcpkg/pull/56036) | [cocoyaxi] Fix find_package(coost) |
