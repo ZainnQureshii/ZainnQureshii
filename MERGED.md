@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 365** (348 merged on GitHub, 17 landed through the project's internal review).
+**Total: 366** (349 merged on GitHub, 17 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -29,10 +29,11 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (348)
+## Merged on GitHub (349)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-29 | [boa-dev/boa#5714](https://github.com/boa-dev/boa/pull/5714) | Fix the common.rs link in the fuzz README |
 | 2026-12-28 | [google/keep-sorted#164](https://github.com/google/keep-sorted/pull/164) | fix: Stop adding blank lines with group_end_regex and newline_separated. |
 | 2026-12-28 | [microsoft/FluidFramework#29016](https://github.com/microsoft/FluidFramework/pull/29016) | fix(fetch-tool): make the fluid-fetch and replayTool commands start |
 | 2026-12-28 | [google/model-viewer#5246](https://github.com/google/model-viewer/pull/5246) | docs: let npm resolve the Three.js peer dependency |
