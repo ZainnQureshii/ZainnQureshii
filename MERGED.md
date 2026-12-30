@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 400** (381 merged on GitHub, 19 landed through the project's internal review).
+**Total: 401** (382 merged on GitHub, 19 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -31,10 +31,11 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (381)
+## Merged on GitHub (382)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-30 | [google/bumble#1077](https://github.com/google/bumble/pull/1077) | rfcomm: close the DLC when the peer disconnects it |
 | 2026-12-30 | [dotnet/iot#2676](https://github.com/dotnet/iot/pull/2676) | Fix negative temperature readings in Mcp960x |
 | 2026-12-30 | [dotnet/iot#2674](https://github.com/dotnet/iot/pull/2674) | Fix negative temperature readings in Max31856 |
 | 2026-12-30 | [NVIDIA/AutoFA#91](https://github.com/NVIDIA/AutoFA/pull/91) | fix(data): interpolate medians in efficiency metrics |
