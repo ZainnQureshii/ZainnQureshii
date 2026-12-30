@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 389** (371 merged on GitHub, 18 landed through the project's internal review).
+**Total: 390** (372 merged on GitHub, 18 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -30,10 +30,11 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (371)
+## Merged on GitHub (372)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-30 | [google/mantis#217](https://github.com/google/mantis/pull/217) | fix(knowledge): keep still present findings out of --outcome fixed |
 | 2026-12-29 | [airbnb/lottie-ios#2736](https://github.com/airbnb/lottie-ios/pull/2736) | Preserve text tracking in the Main Thread rendering engine |
 | 2026-12-29 | [NVIDIA/skills#1155](https://github.com/NVIDIA/skills/pull/1155) | docs: link Manual Fallback to the skills catalog |
 | 2026-12-29 | [NVIDIA/NVFlare#6144](https://github.com/NVIDIA/NVFlare/pull/6144) | Let the model quantizer pass 0-d parameters it cannot encode |
