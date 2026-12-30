@@ -805,6 +805,18 @@
     "mattermost/mattermost": "Mattermost"
    },
    "why": "The Mattermost project is owned and run by the private company Mattermost Inc, which has had no sale or new funding round since its 2019 Series B, when Forge Global put its value at about 323 million "
+  },
+  {
+   "name": "Palo Alto Networks",
+   "value_usd_b": 436,
+   "as_of": "30 Dec 2026",
+   "owners": [
+    "paloaltonetworks"
+   ],
+   "projects": {
+    "paloaltonetworks/docusaurus-openapi-docs": "Docusaurus OpenAPI Docs"
+   },
+   "why": "Palo Alto Networks owns the project and publishes its npm packages as part of its pan.dev developer site (GitHub repo, Yarn registry and gallery.pan.dev); the value is the 30 Dec 2026 market cap from "
   }
  ],
  "checked": {
