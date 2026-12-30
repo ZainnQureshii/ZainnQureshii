@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 390** (372 merged on GitHub, 18 landed through the project's internal review).
+**Total: 393** (375 merged on GitHub, 18 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -30,10 +30,13 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (372)
+## Merged on GitHub (375)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-30 | [chinabugotech/hutool#4487](https://github.com/chinabugotech/hutool/pull/4487) | fix: Convert 转换嵌套泛型字段时正确创建 EnumMap、SortedMap 等类型 |
+| 2026-12-30 | [Tencent/tmagic-editor#726](https://github.com/Tencent/tmagic-editor/pull/726) | fix(editor): keep the order of several layers dragged down together |
+| 2026-12-30 | [Tencent/tmagic-editor#728](https://github.com/Tencent/tmagic-editor/pull/728) | fix(editor): collect data source bindings that follow another changed object |
 | 2026-12-30 | [google/mantis#217](https://github.com/google/mantis/pull/217) | fix(knowledge): keep still present findings out of --outcome fixed |
 | 2026-12-29 | [airbnb/lottie-ios#2736](https://github.com/airbnb/lottie-ios/pull/2736) | Preserve text tracking in the Main Thread rendering engine |
 | 2026-12-29 | [NVIDIA/skills#1155](https://github.com/NVIDIA/skills/pull/1155) | docs: link Manual Fallback to the skills catalog |
