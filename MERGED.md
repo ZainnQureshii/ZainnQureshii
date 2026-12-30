@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 404** (385 merged on GitHub, 19 landed through the project's internal review).
+**Total: 405** (386 merged on GitHub, 19 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -31,10 +31,11 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (385)
+## Merged on GitHub (386)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-30 | [google/syzkaller#8366](https://github.com/google/syzkaller/pull/8366) | pkg/email: keep no-newline markers and git extended headers in ParsePatch |
 | 2026-12-30 | [PaloAltoNetworks/docusaurus-openapi-docs#1811](https://github.com/PaloAltoNetworks/docusaurus-openapi-docs/pull/1811) | fix(plugin): omit the empty Schemas category when every schema has x-tags |
 | 2026-12-30 | [NVIDIA-NeMo/labs-molt#369](https://github.com/NVIDIA-NeMo/labs-molt/pull/369) | fix(grader): accept ft and in as unit suffixes |
 | 2026-12-30 | [google/libphonenumber#4133](https://github.com/google/libphonenumber/pull/4133) | Correct the AsYouTypeFormatter docs on full-width and Arabic-Indic digits |
