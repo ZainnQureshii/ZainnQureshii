@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 407** (388 merged on GitHub, 19 landed through the project's internal review).
+**Total: 408** (389 merged on GitHub, 19 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -31,10 +31,11 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (388)
+## Merged on GitHub (389)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-30 | [microsoft/conductor#776](https://github.com/microsoft/conductor/pull/776) | fix(engine): pass native bool and null through input_mapping |
 | 2026-12-30 | [dotnet/roslynator#1990](https://github.com/dotnet/roslynator/pull/1990) | Fix RR0034 to preserve the right operand grouping |
 | 2026-12-30 | [microsoft/waza#1740](https://github.com/microsoft/waza/pull/1740) | fix(cli): fall back to an existing path for bare tokens profile/suggest arguments |
 | 2026-12-30 | [google/syzkaller#8366](https://github.com/google/syzkaller/pull/8366) | pkg/email: keep no-newline markers and git extended headers in ParsePatch |
