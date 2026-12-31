@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 411** (392 merged on GitHub, 19 landed through the project's internal review).
+**Total: 412** (393 merged on GitHub, 19 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -31,10 +31,11 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (392)
+## Merged on GitHub (393)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-31 | [google/sentencepiece#1430](https://github.com/google/sentencepiece/pull/1430) | fix(python): accept any iterable of sentences in Train |
 | 2026-12-31 | [microsoft/conductor#779](https://github.com/microsoft/conductor/pull/779) | fix(engine): identify group outputs by name, not by their keys |
 | 2026-12-30 | [github/gitignore#4964](https://github.com/github/gitignore/pull/4964) | Keep Android manifest inputs visible in the Unreal Engine template |
 | 2026-12-30 | [angular/angular#72798](https://github.com/angular/angular/pull/72798) | fix(common): use AM/PM when a locale has no extra day periods |
