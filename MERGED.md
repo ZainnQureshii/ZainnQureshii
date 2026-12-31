@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 415** (396 merged on GitHub, 19 landed through the project's internal review).
+**Total: 416** (397 merged on GitHub, 19 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -31,10 +31,11 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (396)
+## Merged on GitHub (397)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2026-12-31 | [google/syzkaller#8370](https://github.com/google/syzkaller/pull/8370) | tools/syz-db: delete programs that become empty in rm |
 | 2026-12-31 | [NVIDIA-NeMo/Automodel#5553](https://github.com/NVIDIA-NeMo/Automodel/pull/5553) | fix(datasets): keep non-ASCII tool arguments readable in ChatDataset |
 | 2026-12-31 | [github/awesome-copilot#7605](https://github.com/github/awesome-copilot/pull/7605) | Preserve dot paths in CodeTour skeletons 🤖🤖🤖 |
 | 2026-12-31 | [awslabs/cli-agent-orchestrator#2156](https://github.com/awslabs/cli-agent-orchestrator/pull/2156) | fix(skills): refuse to remove a skill with a mount or a protected entry in it |
