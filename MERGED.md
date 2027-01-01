@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 427** (408 merged on GitHub, 19 landed through the project's internal review).
+**Total: 428** (409 merged on GitHub, 19 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -31,10 +31,11 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (408)
+## Merged on GitHub (409)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2027-01-01 | [google/agentmesh#1179](https://github.com/google/agentmesh/pull/1179) | fix(llmgateway): report a prompt Gemini blocked as filtered |
 | 2027-01-01 | [google/go-cloud#3956](https://github.com/google/go-cloud/pull/3956) | docstore/driver: encode values whose marshaler methods have pointer receivers |
 | 2027-01-01 | [dotnet/roslynator#1992](https://github.com/dotnet/roslynator/pull/1992) | Fix RCS1146 for overloaded and dynamic null comparisons |
 | 2027-01-01 | [dotnet/fsharp#21260](https://github.com/dotnet/fsharp/pull/21260) | Fix two dead links in the contributor guides |
