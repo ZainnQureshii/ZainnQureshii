@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 423** (404 merged on GitHub, 19 landed through the project's internal review).
+**Total: 424** (405 merged on GitHub, 19 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -31,10 +31,11 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (404)
+## Merged on GitHub (405)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2027-01-01 | [apple/swift-protobuf#2433](https://github.com/apple/swift-protobuf/pull/2433) | Accept map entries without a key or value in TextFormat |
 | 2027-01-01 | [Tencent/tdesign-react#4586](https://github.com/Tencent/tdesign-react/pull/4586) | fix(Menu): respect 0 and an empty string as the controlled value |
 | 2027-01-01 | [NVIDIA/SkillEvaluator#1237](https://github.com/NVIDIA/SkillEvaluator/pull/1237) | fix(tier1): handle continued pins in the requirements hygiene check |
 | 2027-01-01 | [GoogleCloudPlatform/scion#8152](https://github.com/GoogleCloudPlatform/scion/pull/8152) | fix(cmd): keep relative paths local in harness-config install |
