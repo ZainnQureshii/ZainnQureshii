@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 434** (414 merged on GitHub, 20 landed through the project's internal review).
+**Total: 435** (415 merged on GitHub, 20 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -32,10 +32,11 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (414)
+## Merged on GitHub (415)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2027-01-02 | [dotnet/iot#2678](https://github.com/dotnet/iot/pull/2678) | Fix negative acceleration readings in Adxl357 |
 | 2027-01-02 | [microsoft/ai-agents-for-beginners#831](https://github.com/microsoft/ai-agents-for-beginners/pull/831) | [Lesson-14] Fix workflow and middleware examples for Agent Framework 1.26 |
 | 2027-01-02 | [microsoft/tgrep#256](https://github.com/microsoft/tgrep/pull/256) | Exclude every line of a multiline match with -U -v |
 | 2027-01-02 | [PowerShell/DSC#1973](https://github.com/PowerShell/DSC/pull/1973) | Fix `/31` range and number checks in the CIDR functions |
