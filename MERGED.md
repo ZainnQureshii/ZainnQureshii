@@ -1,16 +1,17 @@
 # Merged open source pull requests
 
-**Total: 431** (412 merged on GitHub, 19 landed through the project's internal review).
+**Total: 432** (412 merged on GitHub, 20 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
 GitHub Docs team landed one fix in its own pull request with me as co-author. Each internal landing
 below links to the commit that landed.
 
-## Landed through internal review (19)
+## Landed through internal review (20)
 
 | Landed | Organization | Pull request | Title | Landed commit |
 |---|---|---|---|---|
+| 2027-01-02 | AMD | [ROCm/FastFlowLM#1821](https://github.com/ROCm/FastFlowLM/pull/1821) | fix(server): read multipart forms as .NET and Dart clients send them | [36e6058](https://github.com/ROCm/FastFlowLM/commit/36e60581d915ee43194ac070b439cd46fbb6e2c4) |
 | 2026-12-30 | Meta | [facebookresearch/faiss#6187](https://github.com/facebookresearch/faiss/pull/6187) | Fix downcast and flip_to_ivf of IndexHNSW2Level | [5cd8527](https://github.com/facebookresearch/faiss/commit/5cd85277c07f41d32c838cc72a25dc9dfc9e5eff) |
 | 2026-12-28 | Meta | [meta/hermes#2308](https://github.com/meta/hermes/pull/2308) | Validate toFixed receivers before coercing fractionDigits | [62e0f94](https://github.com/meta/hermes/commit/62e0f94b15116b6141446bfa902b3cf7ca2308db) |
 | 2026-12-22 | Meta | [meta/Ax#5338](https://github.com/meta/Ax/pull/5338) | Fix row offset in SobolSensitivity second order bootstrap indices | [c0aefa1](https://github.com/meta/Ax/commit/c0aefa11b92f650e24bb91e9287805dee1cdbbe4) |
