@@ -23,6 +23,7 @@ I work with coding agents as a team rather than one at a time. A single agent tr
 - **Broadcom**: Spring AMQP
 - **Meta**: React Native, zstd, folly, Faiss, PyTorch3D (some landed through Meta's internal review)
 - **GitHub**: Spec Kit, Awesome Copilot, GitHub Docs
+- **AMD**: fastflowlm
 - **Palo Alto Networks**: Docusaurus OpenAPI Docs
 - **Tencent**: PuerTS
 - **IBM**: Docling
@@ -34,7 +35,6 @@ I work with coding agents as a team rather than one at a time. A single agent tr
 - **Hugging Face**: Datasets, LeRobot
 - **Grafana Labs**: k6, Loki, Alloy
 - **OutSystems**: Ionic Framework
-- **Lightning AI**: PyTorch Lightning
 <!-- open-source-companies:end -->
 
 <p align="center">
