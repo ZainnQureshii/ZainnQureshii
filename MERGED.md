@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 437** (417 merged on GitHub, 20 landed through the project's internal review).
+**Total: 438** (418 merged on GitHub, 20 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -32,10 +32,11 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (417)
+## Merged on GitHub (418)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2027-01-02 | [NVIDIA/SkillEvaluator#1359](https://github.com/NVIDIA/SkillEvaluator/pull/1359) | fix(reporting): count zero skills in GitHub summaries when no checks run |
 | 2027-01-02 | [dotnet/roslynator#2006](https://github.com/dotnet/roslynator/pull/2006) | Fix RR0035 to unwrap nullable value types and add parentheses |
 | 2027-01-02 | [DotNetLiguria/dotnetliguriawebsite#83](https://github.com/DotNetLiguria/dotnetliguriawebsite/pull/83) | Hide the generated file name in the event materials |
 | 2027-01-02 | [dotnet/iot#2678](https://github.com/dotnet/iot/pull/2678) | Fix negative acceleration readings in Adxl357 |
