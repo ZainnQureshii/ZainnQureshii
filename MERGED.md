@@ -1,6 +1,6 @@
 # Merged open source pull requests
 
-**Total: 440** (420 merged on GitHub, 20 landed through the project's internal review).
+**Total: 441** (421 merged on GitHub, 20 landed through the project's internal review).
 
 Some projects do not merge on GitHub. Meta imports a pull request into its internal repository,
 lands it there and closes the GitHub pull request with a note that names the landed commit. The
@@ -32,10 +32,11 @@ below links to the commit that landed.
 | 2026-11-12 | Meta | [facebookresearch/faiss#5882](https://github.com/facebookresearch/faiss/pull/5882) | Fix pack_bitstrings with NumPy bit widths | [65a4e38](https://github.com/facebookresearch/faiss/commit/65a4e3880ece1494c9d79e06f886c89810a1f85a) |
 | 2026-11-10 | GitHub | [github/docs#46876](https://github.com/github/docs/pull/46876) | Fix variable examples in reusable content docs | [e38b7f3](https://github.com/github/docs/commit/e38b7f35ef5ae31db6d918a44083c75745b03a88) |
 
-## Merged on GitHub (420)
+## Merged on GitHub (421)
 
 | Merged | Pull request | Title |
 |---|---|---|
+| 2027-01-02 | [microsoft/playwright#45075](https://github.com/microsoft/playwright/pull/45075) | fix(junit): report output of skipped and interrupted tests |
 | 2027-01-02 | [google/go-cloud#3958](https://github.com/google/go-cloud/pull/3958) | docstore/memdocstore: keep projected nulls, don't panic on null decode |
 | 2027-01-02 | [airbnb/lottie-ios#2745](https://github.com/airbnb/lottie-ios/pull/2745) | Don't fail decoding when text tracking (`tr`) is missing |
 | 2027-01-02 | [NVIDIA/SkillEvaluator#1359](https://github.com/NVIDIA/SkillEvaluator/pull/1359) | fix(reporting): count zero skills in GitHub summaries when no checks run |
